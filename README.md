@@ -1,12 +1,13 @@
 # tnt.etf.rs archive
 
-1. Create a public GitHub repo and upload these files (keep the `.github` folder).
-2. Settings → Pages → Source: **GitHub Actions**.
-3. Settings → Secrets and variables → Actions → New secret named `PASSWORDS`, as JSON. Never put passwords in a file.
+Arhiva za fajlove skladistene na domenu tnt.etf.rs, cilj arhive je da se skine pritisak sa tnt servera kako bi brze moglo da se pristupi materijalima
 
-       {"~oe3de/private/": "username:password", "~peja/exams/": "username:password"}
+SVI FAJLOVI PRONADJENI U ARHIVI VLASNISTVO SU ETF-A I PROFESORA KOJI SU IH STVORILI OVAJ SAJT SLUZI SAMO ZA ARHIVU I KAKO BI OMOGUCIO BRZI PRISTUP MATERIJALIMA SKLADISTENIM NA TNT DOMENU
 
-4. Actions → Update archive → **Run workflow**. Enter `all`, `main`, or one course name.
+Ovaj projekat je u celosti kreiran koristeci AI, absolutno ne savetujem koriscenje ovih materijala kao izvor hitnih informacija ili notifikacija koje mogu da se nadju na nekim od tnt sajtova
 
-Fetched files are kept in one `data-<course>` branch per site; protected files are stored encrypted.
-To remove a course, delete it from `sites.txt` and delete its branch.
+Korisno je za brz pristup materijalima dostupnim na razlicitim kursevima koji su hostovani na TNT-u kojima inace treba vise vremena da se ucitaju, npr pdf skripte ili takve stvari
+
+Postoji auto fetch koji ce skupljati promene sa TNT-a ali kako se ne bi taj server dodatno opteretio mozete racunati da su promene dostupne 24h nakon sto ih profesor promeni
+
+HOMEPAGE arhive: [https://revani-bak.github.io/tnt-archive/](https://revani-bak.github.io/tnt-archive/)
