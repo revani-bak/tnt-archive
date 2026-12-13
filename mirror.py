@@ -4,8 +4,8 @@ from datetime import datetime
 from urllib.parse import urljoin, urlsplit, urlunsplit, unquote, quote
 from zoneinfo import ZoneInfo
 import requests
-requests.utils.default_user_agent = lambda *a: "tnt-archive (+https://github.com/revani-bak/tnt-archive)"
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+requests.utils.default_user_agent = lambda *a: "tnt-archive (+https://github.com/revani-bak/tnt-archive)"
 
 BASE = os.getenv("BASE", "http://tnt.etf.rs/")
 HOSTS = {urlsplit(BASE).netloc, "tnt.etf.bg.ac.rs"}
