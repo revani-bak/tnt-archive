@@ -32,6 +32,7 @@ jobs:
           done
           echo "sites=$(python mirror.py list "$SITE")" >> "$GITHUB_OUTPUT"
   fetch:
+    if: inputs.site != 'publish'
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 350
