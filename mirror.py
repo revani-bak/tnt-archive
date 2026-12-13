@@ -170,8 +170,18 @@ def crawl(site):
         if f not in used:
             os.remove(f"{folder}/{f}")
 
+def names():
+    """sites.txt lines: "course = Displayed name" (the name is optional)."""
+    out = {}
+    for line in open("sites.txt", encoding="utf-8-sig"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            site, _, name = line.partition("=")
+            out[site.strip().strip("/").lstrip("~")] = name.strip()
+    return out
+
 def all_sites():
-    listed = [l.strip().lstrip("~").strip("/") for l in open("sites.txt") if l.strip() and l[0] != "#"]
+    listed = list(names())
     states = read_states()
     found = [s for st in states.values() for s in st["discovered"]]
     return sorted(set(["main"] + listed + found + list(states)), key=lambda s: (s != "main", s))
@@ -221,20 +231,20 @@ def build():
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             open(dest, "wb").write(data)
     rows = ""
-    action = f"https://github.com/{os.getenv('GITHUB_REPOSITORY', '')}/actions/workflows/mirror.yml"
+    titles = names()
     for s in all_sites():
         st = states.get(s, {})
         to, shut = paths.get(home(s), (None, False))
         link = home(s) if not to else ("unlock.html#" + to if shut else quote(to, safe="/~"))
         note = f" ({st['failed']} failed)" if st.get("failed") else ""
-        rows += (f'<tr><td><a href="{html.escape(link)}">{html.escape(s)}</a><td>{when(st.get("changed"))}'
-                 f'<td>{when(st.get("checked"))}{note}<td><a href="{action}">update</a>')
+        rows += (f'<tr><td><a href="{html.escape(link)}">{html.escape(titles.get(s) or s)}</a><td>{html.escape(s)}<td>{when(st.get("changed"))}'
+                 f'<td>{when(st.get("checked"))}{note}')
     open("public/index.html", "w", encoding="utf-8").write(
         '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
         '<title>TNT archive</title><style>:root{color-scheme:light dark}body{font:16px sans-serif;max-width:50em;'
         'margin:2em auto;padding:0 1em}table{width:100%;border-collapse:collapse}td,th{padding:.5em;'
         'text-align:left;border-bottom:1px solid #8886}</style><h1>TNT archive</h1>'
-        f'<table><tr><th>Site<th>Content changed<th>Last checked<th>Fetch{rows}</table>')
+        f'<table><tr><th>Name<th>Site<th>Content changed<th>Last checked{rows}</table>')
     shutil.copy("unlock.html", "public/unlock.html")
     total = sum(os.path.getsize(p) for p in glob.glob("public/**", recursive=True) if os.path.isfile(p))
     print(f"Built {total / 1024**2:.0f} MB")

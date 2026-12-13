@@ -1,8 +1,11 @@
-# One course per line. "main" and courses linked from fetched pages are added automatically.
-oe3de
-19e042de1
-19e042oae
+# One site per line:  folder = Name shown on the home page
+# Edit the text after "=". Sites found automatically can be named by adding a line.
+main = Katedra za elektroniku
+oe2em = Električna merenja
+oe2ode = Osnovi digitalne elektronike
+oe3de = Digitalna elektronika 2
+oe4sae = Praktikum iz softverskih alata u elektronici
+19e042de1 = Digitalna elektronika 1
+19e042oae = Osnovi analogne elektronike
 oe_eg
-oe2ode
-oe4sae
-peja
+peja = Predrag Pejović
