@@ -1,6 +1,6 @@
 import functools, glob, hashlib, html, json, os, posixpath, re, shutil, sys, time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timezone
 from urllib.parse import urljoin, urlsplit, urlunsplit, unquote, quote
 from zoneinfo import ZoneInfo
 import requests
@@ -173,13 +173,17 @@ def crawl(site):
             os.remove(f"{folder}/{f}")
 
 def names():
-    """sites.txt lines: "course = Displayed name" (the name is optional)."""
+    """sites.txt lines: "course = Displayed name | daily" (name and schedule optional)."""
     out = {}
     for line in open("sites.txt", encoding="utf-8-sig"):
         line = line.strip()
         if line and not line.startswith("#"):
+            line, _, auto = line.partition("|")
             site, _, name = line.partition("=")
-            out[site.strip().strip("/").lstrip("~")] = name.strip()
+            auto = auto.strip().lower()
+            if auto not in ("", "daily", "weekly"):
+                sys.exit(f"sites.txt: use daily or weekly, not '{auto}'")
+            out[site.strip().strip("/").lstrip("~")] = name.strip(), auto
     return out
 
 def all_sites():
@@ -254,14 +258,15 @@ def build():
         link = home(s) if not to else ("unlock.html#" + to if shut else quote(to, safe="/~"))
         code = f'<a href="{html.escape(link)}">{html.escape(s)}</a>' if st else html.escape(s)
         note = f" ({st['failed']} failed)" if st.get("failed") else ""
-        rows += (f'<tr><td>{html.escape(titles.get(s) or "—")}<td>{code}<td>{when(st.get("changed"))}'
+        rows += (f'<tr><td>{html.escape(titles.get(s, ("", ""))[0] or "—")}<td>{code}<td>{dict(daily="daily", weekly="Mondays").get(titles.get(s, ("", ""))[1], "manual only")}<td>{when(st.get("changed"))}'
                  f'<td>{when(st.get("checked"))}{note}')
     open("public/index.html", "w", encoding="utf-8").write(
         '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
         '<title>TNT archive</title><style>:root{color-scheme:light dark}body{font:16px sans-serif;max-width:50em;'
         'margin:2em auto;padding:0 1em}table{width:100%;border-collapse:collapse}td,th{padding:.5em;'
         'text-align:left;border-bottom:1px solid #8886}</style>' + (readme() or '<h1>TNT archive</h1>') +
-        f'<table><tr><th>Name<th>Site<th>Content changed<th>Last checked{rows}</table>')
+        f'<p>Automatic fetches start around {datetime.now(timezone.utc).replace(hour=1, minute=17).astimezone(ZoneInfo("Europe/Belgrade")):%H:%M} (Belgrade time).</p>'
+        f'<table><tr><th>Name<th>Site<th>Automatic fetch<th>Content changed<th>Last checked{rows}</table>')
     shutil.copy("unlock.html", "public/unlock.html")
     total = sum(os.path.getsize(p) for p in glob.glob("public/**", recursive=True) if os.path.isfile(p))
     print(f"Built {total / 1024**2:.0f} MB")
@@ -273,7 +278,12 @@ if __name__ == "__main__":
     if not re.fullmatch(r"[\w.-]+", arg):
         sys.exit("Bad site name")
     if cmd == "list":
-        print(json.dumps(all_sites() if arg == "all" else [arg]))
+        monday = datetime.now(timezone.utc).weekday() == 0
+        if arg == "scheduled":
+            sites = [s for s, (_, a) in names().items() if a == "daily" or (a == "weekly" and monday)]
+        else:
+            sites = all_sites() if arg == "all" else [] if arg == "publish" else [arg]
+        print(json.dumps(sites))
     elif cmd == "fetch":
         crawl(arg)
     else:
