@@ -5,6 +5,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit, unquote, quote
 from zoneinfo import ZoneInfo
 import requests
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
 requests.utils.default_user_agent = lambda *a: "tnt-archive (+https://github.com/revani-bak/tnt-archive)"
 
 BASE = os.getenv("BASE", "http://tnt.etf.rs/")
@@ -190,6 +191,20 @@ def all_sites():
 def when(t):
     return datetime.fromtimestamp(t, ZoneInfo("Europe/Belgrade")).strftime("%d.%m.%Y. %H:%M") if t else "never"
 
+def readme():
+    """README.md as HTML: headings, paragraphs, bold and links."""
+    if not os.path.exists("README.md"):
+        return ""
+    out = ""
+    for block in re.split(r"\n\s*\n", open("README.md", encoding="utf-8-sig").read().strip()):
+        t = html.escape(block.strip())
+        t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', t)
+        t = re.sub(r"\*\*\*(.+?)\*\*\*", r"<b><i>\1</i></b>", t)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+        h = re.fullmatch(r"(#{1,6})\s+(.*)", t)
+        out += f"<h{len(h[1])}>{h[2]}</h{len(h[1])}>" if h else f"<p>{t}</p>"
+    return out
+
 def build():
     shutil.rmtree("public", ignore_errors=True)
     os.makedirs("public")
@@ -245,7 +260,7 @@ def build():
         '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
         '<title>TNT archive</title><style>:root{color-scheme:light dark}body{font:16px sans-serif;max-width:50em;'
         'margin:2em auto;padding:0 1em}table{width:100%;border-collapse:collapse}td,th{padding:.5em;'
-        'text-align:left;border-bottom:1px solid #8886}</style><h1>TNT archive</h1>'
+        'text-align:left;border-bottom:1px solid #8886}</style>' + (readme() or '<h1>TNT archive</h1>') +
         f'<table><tr><th>Name<th>Site<th>Content changed<th>Last checked{rows}</table>')
     shutil.copy("unlock.html", "public/unlock.html")
     total = sum(os.path.getsize(p) for p in glob.glob("public/**", recursive=True) if os.path.isfile(p))
