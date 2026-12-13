@@ -1,0 +1,47 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Protected material</title>
+<style>body{margin:0;font-family:sans-serif}iframe{border:0;width:100vw;height:100vh;background:#fff}</style>
+<body>Unlocking…
+<script>
+const TYPES={html:"text/html",htm:"text/html",pdf:"application/pdf",css:"text/css",js:"text/javascript",
+  png:"image/png",jpg:"image/jpeg",jpeg:"image/jpeg",gif:"image/gif",svg:"image/svg+xml",txt:"text/plain;charset=utf-8"};
+const path=decodeURIComponent(location.hash.slice(1)), slot="pw:"+path.split("/")[0];
+const ext=p=>p.split(".").pop().toLowerCase();
+async function open_(p,pw){
+  const res=await fetch(p.split("/").map(encodeURIComponent).join("/")+".enc");
+  if(!res.ok) throw new Error("missing");
+  const b=new Uint8Array(await res.arrayBuffer());
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+  const key=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:b.slice(0,16),iterations:600000},
+    base,{name:"AES-GCM",length:256},false,["decrypt"]);
+  const plain=await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(16,28)},key,b.slice(28));
+  return new Blob([plain],{type:TYPES[ext(p)]||"application/octet-stream"});
+}
+async function main(){
+  const pw=sessionStorage.getItem(slot)||prompt("Password for this course material:");
+  if(pw===null){document.body.textContent="A password is needed. Reload to try again.";return;}
+  let blob;
+  try{blob=await open_(path,pw);}
+  catch(e){
+    if(e.message==="missing"){document.body.textContent="File not found in the archive.";return;}
+    sessionStorage.removeItem(slot);alert("Wrong password");return main();
+  }
+  sessionStorage.setItem(slot,pw);
+  if(TYPES[ext(path)]==="text/html"){
+    let text=await blob.text();
+    for(const m of [...text.matchAll(/"unlock\.html#([^"]+\.(?:css|png|jpe?g|gif|svg))"/gi)]){
+      try{text=text.replace(m[0],'"'+URL.createObjectURL(await open_(decodeURIComponent(m[1]),pw))+'"');}catch(e){}
+    }
+    const f=document.createElement("iframe");
+    f.srcdoc='<base target="_top">'+text;
+    document.body.replaceChildren(f);
+  }else{
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);a.download=path.split("/").pop();a.textContent="Download "+a.download;
+    document.body.replaceChildren(a);
+    if(ext(path)==="pdf"){a.removeAttribute("download");location.assign(a.href);} else a.click();
+  }
+}
+addEventListener("hashchange",()=>location.reload());
+main();
+</script>
