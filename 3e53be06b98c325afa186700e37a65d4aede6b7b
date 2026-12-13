@@ -1,0 +1,397 @@
+<html>
+
+<head>
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+
+<title>EM</title>
+
+</head>
+
+
+
+<body style="font-family: monospace;" bgcolor="#D1D0CE">
+
+<hr style="width: 100%; height: 2px;">
+
+<h2>
+ELEKTRIČNA MERENJA, 19E042EM<br>
+</h2>
+
+<hr style="width: 100%; height: 2px;">
+
+
+
+<h3>
+
+<b>
+Predavanja: dr Predrag Pejović, redovni profesor, 
+<a href="mailto:peja@etf.rs">peja@etf.rs</a>, 
+<a href="http://tnt.etf.rs/~peja">http://tnt.etf.rs/~peja</a> i <a href="http://peja.freedombox.rocks/peja/">http://peja.freedombox.rocks/peja/</a>
+
+</b>
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<b>Sajtovi predmeta (mirror):</b>
+<ol>
+<li> <a href="http://tnt.etf.rs/~oe2em">http://tnt.etf.rs/~oe2em</a></li>
+<li> <a href="http://peja.freedombox.rocks/EM">http://peja.freedombox.rocks/EM</a></li>
+<li> <a href="http://pejovic.freedombox.rocks/EM">http://pejovic.freedombox.rocks/EM</a></li>
+</ol>
+</p>
+
+</h3>
+
+<!---hr style="width: 100%; height: 2px;">
+
+<h3>
+<b> <!---style="color:red;">
+OBAVEŠTENJE: Sva predavanja i svi nastavni materijali su dostupni online. Tako će i ostati. Konsultacije: e-mail <a href="mailto:peja@etf.rs">peja@etf.rs</a>.
+</b>
+</h3--->
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<!---h3> <!---style="color: red">
+Septembar 2026, <a href="em-2026-09-rez.pdf">rezultati ispita</a>. Uvid: e-mail do 15.09.2026. u 24:00.
+</h3>
+
+<hr style="width: 100%; height: 2px;">
+
+
+<h3>
+<a href="em-2026-po.pdf">Predispitne obaveze, školska 2025/2026. godina.</a>
+<h3>
+
+
+
+<hr style="width: 100%; height: 2px;"--->
+<h3>
+<b style="color:red;">
+OBAVEŠTENJE O LABORATORIJSKIM VEŽBAMA:</b><b> Laboratorijske vežbe počinju 05.11.2024. godine u 08:00, a vaš termin možete naći na: <a href="http://tnt.etf.bg.ac.rs/lab/lab_oe2em.htm">http://tnt.etf.bg.ac.rs/lab/lab_oe2em.htm</a>. Pažljivo pročitajte <a href="http://tnt.etf.bg.ac.rs/lab/em_ob.pdf">http://tnt.etf.bg.ac.rs/lab/em_ob.pdf</a> i striktno se držite tog uputstva!
+</b>
+</h3>
+ 
+<hr style="width: 100%; height: 2px;">
+<h3>
+Napomena: Ovo je sajt predmeta Električna merenja (šifra predmeta 19E042EM) koji se drži na Odseku za elektroniku. Istoimeni predmeti sa drugih odseka se po sadržaju i izvođenju nastave razlikuju, imaju različite laboratorijske vežbe i odvojene ispite.
+</h3>
+
+<hr style="width: 100%; height: 2px;">
+
+
+
+
+<!---h3>
+<a href="em-2025-po.pdf">Predispitne obaveze, školska 2024/2025. godina.</a>
+</h3>
+
+<hr style="width: 100%; height: 2px;"--->
+
+<!---h3---> 
+<!--- style="color: red" --->
+<!---Jul 2018, rezultati ispita i uvid u radove: utorak, 10.07.2018, 14:00, 102 levo.
+Oktobar 2018, <a href="em-2018-10-rez.pdf">rezultati ispita</a>. Uvid u rad: javiti se e-mail-om. 
+</h3--->
+
+<!---hr style="width: 100%; height: 2px;">
+
+<p><b>
+Laboratorijske vežbe, školska 2020/2021. godina, <a href="EM-lab-2020.pdf">zbirni rezultati</a>, <a href="EM-rez-20-21-raw.pdf">izvorni rezultati</a>.
+</b></p>
+
+<hr style="width: 100%; height: 2px;"--->
+
+<h3>
+Prezentacije predmeta:
+</h3>
+
+<b>
+
+<ol>
+
+<li>Predrag Pejović, "<a href="https://zenodo.org/record/1320582/files/114-slides.pdf?download=1">Electrical Measurements Revisited --- Experiences from Modernizing the Course</a>," EUROCON 2017, Ohrid, Republic of Macedonia, July 5-8, 2017, pp. 838-844, <a href="https://zenodo.org/record/1320582/files/114-slides.pdf?download=1">slides</a>, <a href="https://doi.org/10.5281/zenodo.1320582"><img src="zenodo.1320582.svg" alt="DOI" height="12"></a></li>
+
+<li>Predrag Pejović, "<a href="https://zenodo.org/record/1320794/files/presentation.pdf?download=1">Programski jezik Python: primena u merenjima</a>", predavanje za studente 13E053MSR 18.12.2017, <a href="https://zenodo.org/record/1320794/files/presentation.pdf?download=1">prezentacija</a>, <a href="https://zenodo.org/record/1320794/files/presentation-handout.pdf?download=1">handouts</a>, <a href="https://doi.org/10.5281/zenodo.1320794"><img src="zenodo.1320794.svg" alt="DOI" height="12"></a></li>
+
+<li>Predrag Pejović, "<a href="https://zenodo.org/record/1477686/files/INDEL-2018-1-presentation.pdf?download=1">An Automated System for Frequency Response Measurement Based on Free Software Tools</a>", INDEL 2018, Banja Luka, November 1-3, 2018. <a href="https://zenodo.org/record/1477686/files/INDEL-2018-1-presentation.pdf?download=1">slides</a>, <a href="https://zenodo.org/record/1477686/files/electrolytic.webm?download=1">movie 1</a>, <a href="https://zenodo.org/record/1477686/files/c-scale.webm?download=1">movie 2</a>, <a href="https://zenodo.org/record/1477686/files/c-noscale.webm?download=1">movie 3</a>, <a href="https://doi.org/10.5281/zenodo.1477686"><img src="zenodo.1477686.svg" alt="DOI" height="12"></a>
+</li>
+
+</ol>
+
+</b>
+</p>
+
+
+
+<!---
+<hr style="width: 100%; height: 2px;">
+<p>
+<b>
+<a href="EM-2017-10-rez.pdf">REZULTATI ISPITA, oktobar 2017.</a><br>
+<a href="EM-2017-09-rez.pdf">REZULTATI ISPITA, septembar 2017.</a><br>
+<a href="EM-2017-07-rez.pdf">REZULTATI ISPITA, jul 2017.</a><br>
+<a href="EM-2017-02-rez.pdf">REZULTATI ISPITA, februar 2017.</a><br>
+<a href="EM-2017-01-rez.pdf">REZULTATI ISPITA, januar 2017.</a>
+</b>
+</p>
+--->
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<h3>
+
+<p>
+Predavanja:
+</p>
+
+<!---p>
+Školska 2021/2022 godina, laboratorijske vežbe, saopštenje: <a href="https://youtu.be/sJg4_wtrUMw">YouTube link</a>
+</p--->
+
+<!---p>
+<a href="http://tnt.etf.bg.ac.rs/lab/lab_oe2em.htm">Laboratorijske vežbe, raspored po grupama, termini</a>, počinju 28.10.2021. u 08:00 za neke grupe.
+</p--->
+
+
+
+<ol>
+
+<li> predavanje, week 01, lecture 1, <a href="https://zenodo.org/record/4067129/files/EM-w01-l1.mkv?download=1">EMw01l1</a> <a href="https://doi.org/10.5281/zenodo.4067129"><img src="zenodo.4067129.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/8MIabdkk4Ks">YouTube link</a></li>
+
+<li> predavanje, week 01, lecture 2, <a href="https://zenodo.org/record/4067939/files/EM-w01-l2.mkv?download=1">EMw01l2</a> <a href="https://doi.org/10.5281/zenodo.4067939"><img src="zenodo.4067939.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/CeWZ2u6lj0w">YouTube link</a></li>
+
+<li> predavanje, week 02, lecture 1, <a href="https://zenodo.org/record/4088879/files/EM-w02-l1.mkv?download=1">EMw02l1</a> <a href="https://doi.org/10.5281/zenodo.4088879"><img src="zenodo.4088879.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/fwWExROluqE">YouTube link</a></li>
+
+<li> predavanje, week 02, lecture 2, <a href="https://zenodo.org/record/4090971/files/EM-w02-l2.mkv?download=1">EMw02l2</a> <a href="https://doi.org/10.5281/zenodo.4090971"><img src="zenodo.4090971.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/IzRerbB_HKQ">YouTube link</a></li>
+
+<li> predavanje, week 03, lecture 1, <a href="https://zenodo.org/record/4117496/files/EM-w03-l1.mkv?download=1">EMw03l1</a> <a href="https://doi.org/10.5281/zenodo.4117496"><img src="zenodo.4117496.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/1bIR1ET8F24">YouTube link</a></li>
+
+<li> predavanje, week 03, lecture 2, <a href="https://zenodo.org/record/4118297/files/EM-w03-l2.mkv?download=1">EMw03l2</a> <a href="https://doi.org/10.5281/zenodo.4118297"><img src="zenodo.4118297.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/KWZaPkm0gmM">YouTube link</a></li>
+
+<li> predavanje, week 04, lecture 1, <a href="https://zenodo.org/record/4156508/files/EM-w04-l1.mkv?download=1">EMw04l1</a> <a href="https://doi.org/10.5281/zenodo.4156508"><img src="zenodo.4156508.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/gvCCl_1QI0E">YouTube link</a></li>
+
+<li> predavanje, week 04, lecture 2, <a href="https://zenodo.org/record/4157185/files/EM-w04-l2.mkv?download=1">EMw04l2</a> <a href="https://doi.org/10.5281/zenodo.4157185"><img src="zenodo.4157185.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/rHacnK0uEiQ">YouTube link</a></li>
+
+<li> predavanje, week 05, lecture 1, <a href="https://zenodo.org/record/4244930/files/EM-w05-l1.mkv?download=1">EMw05l1</a> <a href="https://doi.org/10.5281/zenodo.4244930"><img src="zenodo.4244930.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/-TOmLqZFBDc">YouTube link</a></li>
+
+<li> predavanje, week 05, lecture 2, <a href="https://zenodo.org/record/4245026/files/EM-w05-l2.mkv?download=1">EMw05l2</a> <a href="https://doi.org/10.5281/zenodo.4245026"><img src="zenodo.4245026.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/UlpZStAs2QM">YouTube link</a></li>
+
+<li> predavanje, week 06, lecture 1, <a href="https://zenodo.org/record/4276359/files/EM-w06-l1.mkv?download=1">EMw06l1</a> <a href="https://doi.org/10.5281/zenodo.4276359"><img src="zenodo.4276359.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/saRHCgGT7ac">YouTube link</a></li>
+
+<li> predavanje, week 06, lecture 2, <a href="https://zenodo.org/record/4278026/files/EM-w06-l2.mkv?download=1">EMw06l2</a> <a href="https://doi.org/10.5281/zenodo.4278026"><img src="zenodo.4278026.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/KzAayAUQygw">YouTube link</a></li>
+
+<li> predavanje, week 07, lecture 1, <a href="https://zenodo.org/record/4279690/files/EM-w07-l1.mkv?download=1">EMw07l1</a> <a href="https://doi.org/10.5281/zenodo.4279690"><img src="zenodo.4279690.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/k9MjevxO4e8">YouTube link</a></li>
+
+<li> predavanje, week 07, lecture 2, <a href="https://zenodo.org/record/4279829/files/EM-w07-l2.mkv?download=1">EMw07l2</a> <a href="https://doi.org/10.5281/zenodo.4279829"><img src="zenodo.4279829.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/mZmlbghY0vg">YouTube link</a></li>
+
+<li> predavanje, week 08, lecture 1, <a href="https://zenodo.org/record/4294876/files/EM-w08-l1.mkv?download=1">EMw08l1</a> <a href="https://doi.org/10.5281/zenodo.4294876"><img src="zenodo.4294876.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/KZCbEiVV40U">YouTube link</a></li>
+
+<li> predavanje, week 08, lecture 2, <a href="https://zenodo.org/record/4296609/files/EM-w08-l2.mkv?download=1">EMw08l2</a> <a href="https://doi.org/10.5281/zenodo.4296609"><img src="zenodo.4296609.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/6ByBz6N-ca0">YouTube link</a></li>
+
+<li> predavanje, week 09, lecture 1, <a href="https://zenodo.org/record/4297038/files/EM-w09-l1.mkv?download=1">EMw09l1</a> <a href="https://doi.org/10.5281/zenodo.4297038"><img src="zenodo.4297038.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/waxUeCX_Fws">YouTube link</a></li>
+
+<li> predavanje, week 09, lecture 2, <a href="https://zenodo.org/record/4298957/files/EM-w09-l2.mkv?download=1">EMw09l2</a> <a href="https://doi.org/10.5281/zenodo.4298957"><img src="zenodo.4298957.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/NKT2UA2976A">YouTube link</a></li>
+
+<li> predavanje, week 10, lecture 1, <a href="https://zenodo.org/record/4319118/files/EM-w10-l1.mkv?download=1">EMw10l1</a> <a href="https://doi.org/10.5281/zenodo.4319118"><img src="zenodo.4319118.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/HOp7rh010l4">YouTube link</a></li>
+
+<li> predavanje, week 10, lecture 2, <a href="https://zenodo.org/record/4319124/files/EM-w10-l2.mkv?download=1">EMw10l2</a> <a href="https://doi.org/10.5281/zenodo.4319124"><img src="zenodo.4319124.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/TSVpYpmYjE8">YouTube link</a></li>
+
+<li> predavanje, week 11, lecture 1, <a href="https://zenodo.org/record/4327786/files/EM-w11-l1.mkv?download=1">EMw11l1</a> <a href="https://doi.org/10.5281/zenodo.4327786"><img src="zenodo.4327786.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/3CLmpQHWt_s">YouTube link</a></li>
+
+<li> predavanje, week 11, lecture 2, <a href="https://zenodo.org/record/4328541/files/EM-w11-l2.mkv?download=1">EMw11l2</a> <a href="https://doi.org/10.5281/zenodo.4328541"><img src="zenodo.4328541.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/9jViHvuGCjw">YouTube link</a></li>
+
+<li> predavanje, week 12, lecture 1, <a href="https://zenodo.org/record/4394019/files/EM-w12-l1.mkv?download=1">EMw12l1</a> <a href="https://doi.org/10.5281/zenodo.4394019"><img src="zenodo.4394019.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/L7nrK82uhpQ">YouTube link</a></li>
+
+<li> predavanje, week 12, lecture 2, <a href="https://zenodo.org/record/4394058/files/EM-w12-l2.mkv?download=1">EMw12l2</a> <a href="https://doi.org/10.5281/zenodo.4394058"><img src="zenodo.4394058.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/elFPbONoQ4U">YouTube link</a></li>
+
+<li> predavanje, week 13, lecture 1, <a href="https://zenodo.org/record/4410721/files/EM-w13-l1.mkv?download=1">EMw13l1</a> <a href="https://doi.org/10.5281/zenodo.4410721"><img src="zenodo.4410721.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/uR1b5VIpAOw">YouTube link</a></li>
+
+<li> predavanje, week 13, lecture 2, <a href="https://zenodo.org/record/4411719/files/EM-w13-l2.mkv?download=1">EMw13l2</a> <a href="https://doi.org/10.5281/zenodo.4411719"><img src="zenodo.4411719.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/3CLmpQHWt_s">YouTube link</a></li>
+
+<li> predavanje, week 14, lecture 1, <a href="https://zenodo.org/record/4413719/files/EM-w14-l1.mkv?download=1">EMw14l1</a> <a href="https://doi.org/10.5281/zenodo.4413719"><img src="zenodo.4413719.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/aRYXgmtyFps">YouTube link</a></li>
+
+<li> predavanje, week 14, lecture 2, <a href="https://zenodo.org/record/4414342/files/EM-w14-l2.mkv?download=1">EMw14l2</a> <a href="https://doi.org/10.5281/zenodo.4414342"><img src="zenodo.4414342.svg" alt="DOI" height="12"></a> <a href="https://youtu.be/I9X9x1mKTU0">YouTube link</a></li>
+
+</ol>
+
+</h3>
+
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<h3>
+Literatura:
+</h3>
+
+<ol>
+
+    <li> <a href="https://zenodo.org/record/1311555/files/osc.pdf?download=1"> <b>Princip rada i primena osciloskopa</b></a>, <a href="https://doi.org/10.5281/zenodo.1311555"><img src="zenodo.1311555.svg" alt="DOI" height="12"></a> </li>
+
+    <li> <a href="https://zenodo.org/record/1335250/files/NMiljkovic_Metode_i_instrumentacija_za_elektricna_merenja.pdf?download=1"><b>Metode i instrumentacija za električna merenja</b></a>, <a href="https://doi.org/10.5281/zenodo.1335250"><img src="zenodo.1335250.svg" alt="DOI" height="12"></a> </li>
+    
+    <li> <a href="https://zenodo.org/record/7265052/files/obrada.pdf?download=1"><b>Obrada rezultata merenja</b></a> <a href="https://zenodo.org/record/7265052/files/obrada.m?download=1"><b>GNU Octave primeri</b></a> <a href="https://zenodo.org/record/7265052/files/obrada.py?download=1"><b>Python primeri</b></a> <a href="https://doi.org/10.5281/zenodo.7265052"><img src="zenodo.7265052.svg" alt="DOI" height="12"></a>
+        
+    <li> <a href="https://emineter.files.wordpress.com/2013/10/obrada-rezultata-merenja-anicin.pdf"> <b>Obrada rezultata merenja</b></a>, napredan tekst, za studente koje zanima, opciono</li>
+
+    <li> <a href="ayrton.pdf">Ejrtonov šant</a> <br>
+         program za računanje otpornika u Ejrtonovom šantu <a href="Ayrton.py">Ayrton.py</a><br>
+         modul za prikazivanje podataka u ``engineering notation'' <a href="engineeringnotation.py">engineeringnotation.py</a></li>
+
+    <li> <b><a href="https://zenodo.org/record/1310694/files/pded-da.pdf?download=1">Peak Detector and/or Envelope Detector --- A Detailed Analysis</a>, <a href="https://doi.org/10.5281/zenodo.1310694"><img src="zenodo.1310694.svg" alt="DOI" height="12"></a>, advanced topics, optional</b></li>
+
+    <li> <a href="mostovi.pdf">Mostovi</a> </li>
+
+    <li> <a href="https://zenodo.org/record/5026336/files/kelvinov-most.pdf?download=1"><b>Kelvinov most</b></a>, <a href="kelvin.html">izvođenje sa časa 13.12.2017. godine</a>,  <a href="kelvin.wxmx">wxMaxima fajl sa izvođenjem</a> <a href="https://doi.org/10.5281/zenodo.5026336"><img src="zenodo.5026336.svg" alt="DOI" height="12"></a></li>
+
+    <li> <a href="trozicno.pdf">Trožično merenje otpornosti</a> </li>
+
+    <li> <a href="kembel.pdf">Kembelovo kolo</a> </li>
+
+    <li> <b><a href="https://zenodo.org/record/1311557/files/prirucnik.pdf?download=1">Laboratorijske vežbe iz električnih merenja</a></b>, <a href="https://doi.org/10.5281/zenodo.1311557"><img src="zenodo.1311557.svg" alt="DOI" height="12"></a> </li>
+
+    <li> <b><a href="https://zenodo.org/record/2604337/files/fazorska-transformacija-puna.pdf?download=1">Fazorska transformacija</a></b>, <a href="https://doi.org/10.5281/zenodo.2604337"><img src="zenodo.2604337.svg" alt="DOI" height="12"></a> </li>
+
+</ol>
+</p>
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+
+<p>
+<h3>
+Dopunski materijali za predavanja:
+</h3>
+
+<ol>
+
+<li> <b> <a href="https://zenodo.org/record/1320763/files/lissajous-phase.pdf?download=1">Atlas Lisažuovih figura - određivanje faznog stava</a>, <a href="https://doi.org/10.5281/zenodo.1320763"><img src="zenodo.1320763.svg" alt="DOI" height="12"></a> </b> </li>
+
+<li> <b> <a href="https://zenodo.org/record/1320771/files/lissajous-multitone.pdf?download=1">Atlas Lisažuovih figura - određivanje odnosa frekvencija</a>, <a href="https://doi.org/10.5281/zenodo.1320771"><img src="zenodo.1320771.svg" alt="DOI" height="12"></a> </b> </li>
+
+<li> <b> <a href="https://zenodo.org/record/1320782/files/lissajous-degenerate.pdf?download=1">Atlas Lisažuovih figura - degenerisane krive</a>, <a href="https://doi.org/10.5281/zenodo.1320782"><img src="zenodo.1320782.svg" alt="DOI" height="12"></a> </b> </li>
+
+</ol>
+</p>
+
+
+<hr style="width: 100%; height: 2px;">
+
+<h3>
+Primeri ispitnih zadataka:
+</h3>
+
+<b>
+
+<ol>
+
+<li><a href="EM-2017-01.pdf">Ispitni zadaci, januar 2017.</a></li>
+<li><a href="EM-2017-02.pdf">Ispitni zadaci, februar 2017.</a></li>
+<li><a href="EM-2019-01.pdf">Januar 2019, ispit</a></li>
+<li><a href="EM-2019-01-res.pdf">Januar 2019, rešenja</a></li>
+
+</ol>
+
+</b>
+</p>
+
+
+<!--
+<hr style="width: 100%; height: 2px;">
+<p>
+<b>
+<a href="EM-LAB-2016-2017.pdf">Rezultati laboratorijskih vežbi za 2016/2017. godinu</a>
+</b>
+</p>
+-->
+
+<hr style="width: 100%; height: 2px;">
+
+<h3>
+Softver, GPLv3:
+</h3>
+
+<ol>
+<li> <a href="oscusb3.py">oscusb3.py</a>, Python 3, klasa za usb komunikaciju, podržava osciloskop Tektronix TBS 1052B-EDU, 2021-10-25 </li>
+<li> <a href="oscusb.py">oscusb.py</a>, klasa za usb komunikaciju, podržava osciloskop Tektronix TBS 1052B-EDU, 2017-11-03 </li>
+<li> <a href="oscrs232.py">oscrs232.py</a>, klasa za RS-232 komunikaciju, podržava osciloskope Tektronix TDS 210, TDS 220, TDS 1002, TPS 2024, . . . </li>
+<li> <a href="usbtmcinstall.zip">usbtmcinstall.zip</a>, instalacija usbtmc, pokrenuti sh setusbtmc.sh </li>
+<li> <a href="freqresp.zip">freqresp.zip</a>, programi za snimanje frekvencijske karakteristike naponskog pojačanja i impedanse</li>
+</ol>
+
+
+<hr style="width: 100%; height: 2px;">
+<p>
+<h3>
+Laboratorijske vežbe:
+</h3>
+
+<p>
+<b>
+Na laboratorijskim vežbama svaki student treba da ima odštampan primerak uputstva za vežbu i USB flash na koji će da snimi rezultate merenja!
+</b>
+</p>
+
+<ol start="0">
+
+<li> <a href="uvodni-deo.pdf"><b>Uvod</b></a></li>
+
+<li> <a href="https://zenodo.org/record/5597704/files/vezba-1.pdf?download=1"><b>Multimetar, izvor jednosmernog napona i protobord</b><a>, 
+<a href="https://doi.org/10.5281/zenodo.5597704"><img src="zenodo.5597704.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5597704/files/vezba-1.zip?download=1">vezba-1.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/5597739/files/vezba-2.pdf?download=1"><b>Osciloskop i generator signala</b></a>, 
+<a href="https://doi.org/10.5281/zenodo.5597739"><img src="zenodo.5597739.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5597739/files/vezba-2.zip?download=1">vezba-2.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/5709768/files/vezba-3.pdf?download=1"><b>Upravljanje instrumentima pomoću računara, automatizovana merenja i statistička obrada rezultata merenja</b></a>, <a href="https://doi.org/10.5281/zenodo.5709768"><img src="zenodo.5709768.svg" alt="DOI" height="12"></a><br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5709768/files/vezba-3.zip?download=1">vezba-3.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/5703530/files/vezba-4.pdf?download=1"><b>Merenje impedanse pomoću osciloskopa</b></a>, <a href="https://doi.org/10.5281/zenodo.5703530"><img src="zenodo.5703530.svg" alt="DOI" height="12"></a><br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5703530/files/vezba-4.zip?download=1">vezba-4.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/5733152/files/vezba-5.pdf?download=1"><b>Snimanje karakteriska nelinearnih elemenata pomoću osciloskopa</b></a>, <a href="https://doi.org/10.5281/zenodo.5733152"><img src="zenodo.5733152.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5733152/files/vezba-5.zip?download=1">vezba-5.zip</a> </li>
+    
+<li> <a href="https://zenodo.org/record/5733155/files/vezba-6.pdf?download=1"><b>Frekvencijske karakteristike</b></a>, <a href="https://doi.org/10.5281/zenodo.5733155"><img src="zenodo.5733155.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/5733155/files/vezba-6.zip?download=1">vezba-6.zip</a> </li>  
+
+<li> <a href="https://zenodo.org/record/7438077/files/vezba-7.pdf?download=1"><b>Merenje parametara naizmeničnih veličina</b></a>, 
+
+<a href="https://doi.org/10.5281/zenodo.7438077"><img src="zenodo.7438077.svg" alt="DOI" height="12"></a> <b>NOVO!!!</b> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/7438077/files/vezba-7.zip?download=1">vezba-7.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/2417823/files/vezba-8.pdf?download=1"><b>Merenja na kolima sa raspodeljenim parametrima</b></a>, <a href="https://doi.org/10.5281/zenodo.2417823"><img src="zenodo.2417823.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/2417823/files/vezba-8.zip?download=1">vezba-8.zip</a> </li>
+
+<li> <a href="https://zenodo.org/record/2481976/files/vezba-9.pdf?download=1"><b>Mostovi</b></a>, <a href="https://doi.org/10.5281/zenodo.2481976"><img src="zenodo.2481976.svg" alt="DOI" height="12"></a> <br>
+    programi koji se koriste u vežbi: <a href="https://zenodo.org/record/2481976/files/vezba-9.zip?download=1">vezba-9.zip</a> </li>
+
+</ol>
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<a href="EM-anketa-2017/anketa-2017-rezultat.pdf">Rezultati ankete 2017/2018.</a><br>
+<a href="EM-anketa/anketa-rezultat.pdf">Rezultati ankete 2016/2017.</a>
+</p>
+<hr style="width: 100%; height: 2px;">
+
+</h3>
+
+</body>
+
+
+
+</html>

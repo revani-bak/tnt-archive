@@ -1,0 +1,290 @@
+<!DOCTYPE HTML">
+<HTML>
+ <HEAD>
+  <TITLE>kelvin</TITLE>
+  <META NAME="generator" CONTENT="wxMaxima">
+  <META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=utf-8">
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    displayAlign: "left",
+    context: "MathJax"
+  })
+</script>
+<script type="text/javascript"
+  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML">
+</script>
+  <link rel="stylesheet" type="text/css" href="kelvin_htmlimg/kelvin.css"/>
+ </HEAD>
+ <BODY>
+
+<!-- ***************************************************** -->
+<!--          Created with wxMaxima version 15.08.2         -->
+<!-- ***************************************************** -->
+<noscript><div class="error message">    Please enable JavaScript in order to get a 2d display of the equations embedded in this web page.</div></noscript>\(      \DeclareMathOperator{\abs}{abs}
+\)
+
+<!-- Title cell -->
+
+
+<P CLASS="title">
+Kelvinov most, izvodjenje
+</P>
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+potenciometarski razdelnik
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i1) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">vb</span><span class="code_operator">:</span> <span class="code_variable">R2</span> <span class="code_operator">/</span> (<span class="code_variable">R1</span> <span class="code_operator">+</span> <span class="code_variable">R2</span>) <span class="code_operator">*</span> <span class="code_variable">E</span><span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o1) }\quad \frac{E\cdot \mathit{R2}}{\mathit{R2}+\mathit{R1}}\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+razdelnik na strani nepoznatog otpornika
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i2) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_operator">:</span> <span class="code_variable">v2</span> <span class="code_operator">+</span> <span class="code_variable">R2</span> <span class="code_operator">/</span> (<span class="code_variable">R1</span> <span class="code_operator">+</span> <span class="code_variable">R2</span>) <span class="code_operator">*</span> (<span class="code_variable">v1</span> <span class="code_operator">-</span> <span class="code_variable">v2</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o2) }\quad \frac{\left( \mathit{v1}-\mathit{v2}\right) \cdot \mathit{R2}}{\mathit{R2}+\mathit{R1}}+\mathit{v2}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i3) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_operator">:</span> <span class="code_function">ratsimp</span>(<span class="code_variable">va</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o3) }\quad \frac{\mathit{v2}\cdot \mathit{R1}+\mathit{v1}\cdot \mathit{R2}}{\mathit{R2}+\mathit{R1}}\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+da nadjemo v1 i v2
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i4) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">v2</span><span class="code_operator">:</span> <span class="code_variable">R4</span> <span class="code_operator">/</span> (<span class="code_variable">R4</span> <span class="code_operator">+</span> <span class="code_variable">Rz</span> <span class="code_operator">+</span> <span class="code_variable">R3</span>) <span class="code_operator">*</span> <span class="code_variable">E</span><span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o4) }\quad \frac{E\cdot \mathit{R4}}{\mathit{R4}+\mathit{R3}+\mathit{Rz}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i5) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">v1</span><span class="code_operator">:</span> (<span class="code_variable">R4</span> <span class="code_operator">+</span> <span class="code_variable">Rz</span>) <span class="code_operator">/</span> (<span class="code_variable">R4</span> <span class="code_operator">+</span> <span class="code_variable">Rz</span> <span class="code_operator">+</span> <span class="code_variable">R3</span>) <span class="code_operator">*</span> <span class="code_variable">E</span><span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o5) }\quad \frac{E\cdot \left( \mathit{Rz}+\mathit{R4}\right) }{\mathit{R4}+\mathit{R3}+\mathit{Rz}}\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+da sredimo izraze, prljav posao za wxMaxima
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i6) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o6) }\quad \frac{\mathit{v2}\cdot \mathit{R1}+\mathit{v1}\cdot \mathit{R2}}{\mathit{R2}+\mathit{R1}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i7) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_operator">:</span> <span class="code_function">ev</span>(<span class="code_variable">va</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o7) }\quad \frac{\frac{E\cdot \mathit{R1}\cdot \mathit{R4}}{\mathit{R4}+\mathit{R3}+\mathit{Rz}}+\frac{E\cdot \mathit{R2}\cdot \left( \mathit{Rz}+\mathit{R4}\right) }{\mathit{R4}+\mathit{R3}+\mathit{Rz}}}{\mathit{R2}+\mathit{R1}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i8) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_operator">:</span> <span class="code_function">ratsimp</span>(<span class="code_variable">va</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o8) }\quad \frac{\mathit{Rz}\cdot E\cdot \mathit{R2}+\left( E\cdot \mathit{R2}+E\cdot \mathit{R1}\right) \cdot \mathit{R4}}{\left( \mathit{R1}+\mathit{R2}\right) \cdot \mathit{R4}+\left( \mathit{R1}+\mathit{R2}\right) \cdot \mathit{R3}+\mathit{Rz}\cdot \mathit{R2}+\mathit{Rz}\cdot \mathit{R1}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i9) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">va</span><span class="code_operator">:</span> <span class="code_function">factor</span>(<span class="code_variable">va</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o9) }\quad \frac{E\cdot \left( \mathit{Rz}\cdot \mathit{R2}+\mathit{R1}\cdot \mathit{R4}+\mathit{R2}\cdot \mathit{R4}\right) }{\left( \mathit{R2}+\mathit{R1}\right) \cdot \left( \mathit{R4}+\mathit{R3}+\mathit{Rz}\right) }\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+ravnoteza mosta
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i10) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">e</span><span class="code_operator">:</span> <span class="code_variable">va</span> <span class="code_operator">-</span> <span class="code_variable">vb</span><span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o10) }\quad \frac{E\cdot \left( \mathit{Rz}\cdot \mathit{R2}+\mathit{R1}\cdot \mathit{R4}+\mathit{R2}\cdot \mathit{R4}\right) }{\left( \mathit{R2}+\mathit{R1}\right) \cdot \left( \mathit{R4}+\mathit{R3}+\mathit{Rz}\right) }-\frac{E\cdot \mathit{R2}}{\mathit{R2}+\mathit{R1}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i11) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">e</span><span class="code_operator">:</span> <span class="code_function">ratsimp</span>(<span class="code_variable">e</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o11) }\quad \frac{E\cdot \mathit{R1}\cdot \mathit{R4}-E\cdot \mathit{R2}\cdot \mathit{R3}}{\left( \mathit{R1}+\mathit{R2}\right) \cdot \mathit{R4}+\left( \mathit{R1}+\mathit{R2}\right) \cdot \mathit{R3}+\mathit{Rz}\cdot \mathit{R2}+\mathit{Rz}\cdot \mathit{R1}}\]
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i12) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">e</span><span class="code_operator">:</span> <span class="code_function">factor</span>(<span class="code_variable">e</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o12) }\quad \frac{E\cdot \left( \mathit{R1}\cdot \mathit{R4}-\mathit{R2}\cdot \mathit{R3}\right) }{\left( \mathit{R2}+\mathit{R1}\right) \cdot \left( \mathit{R4}+\mathit{R3}+\mathit{Rz}\right) }\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+imenilac me ne zanima, hocu nulu brojioca
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i13) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">ne</span><span class="code_operator">:</span> <span class="code_function">num</span>(<span class="code_variable">e</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o13) }\quad E\cdot \left( \mathit{R1}\cdot \mathit{R4}-\mathit{R2}\cdot \mathit{R3}\right) \]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+i da resimo
+
+</P>
+
+
+<!-- Code cell -->
+
+
+<TABLE><TR><TD>
+  <SPAN CLASS="prompt">
+(%i14) 
+  </SPAN></TD>
+  <TD><SPAN CLASS="input">
+<span class="code_variable">Rx</span><span class="code_operator">:</span> <span class="code_function">solve</span>(<span class="code_variable">ne</span>, <span class="code_variable">R4</span>)<span class="code_endofline">;</span><span class="code_operator"></span>  </SPAN></TD>
+</TR></TABLE>
+\[\mathrm{\tt (\%o14) }\quad [\mathit{R4}=\frac{\mathit{R2}\cdot \mathit{R3}}{\mathit{R1}}]\]
+
+
+<!-- Text cell -->
+
+
+<P CLASS="comment">
+to je sve, lakse nego rukom na tabli!
+
+</P>
+
+ <HR>
+ <SMALL> Created with <A HREF="http://wxmaxima.sourceforge.net/">wxMaxima</A>.</SMALL>
+ </BODY>
+</HTML>
