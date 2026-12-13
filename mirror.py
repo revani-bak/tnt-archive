@@ -236,8 +236,9 @@ def build():
         st = states.get(s, {})
         to, shut = paths.get(home(s), (None, False))
         link = home(s) if not to else ("unlock.html#" + to if shut else quote(to, safe="/~"))
+        code = f'<a href="{html.escape(link)}">{html.escape(s)}</a>' if st else html.escape(s)
         note = f" ({st['failed']} failed)" if st.get("failed") else ""
-        rows += (f'<tr><td><a href="{html.escape(link)}">{html.escape(titles.get(s) or s)}</a><td>{html.escape(s)}<td>{when(st.get("changed"))}'
+        rows += (f'<tr><td>{html.escape(titles.get(s) or "—")}<td>{code}<td>{when(st.get("changed"))}'
                  f'<td>{when(st.get("checked"))}{note}')
     open("public/index.html", "w", encoding="utf-8").write(
         '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
