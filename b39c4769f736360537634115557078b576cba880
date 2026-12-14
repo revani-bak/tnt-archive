@@ -1,0 +1,172 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043DOS Domaći zadaci</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.domaci{ text-decoration:none; background-color:#BAD8FE; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=domaci.php><li class="domaci">Domaći zadaci i projekti</li></a>
+				<!--<a href=kolokvijumi.php><li class="kolokvijumi">Kolokvijumi</li></a>-->
+				<a href=ispiti.php><li class="ispiti">Ispiti</li></a>
+				<script>/* <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a> */</script>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E043DOS Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Prof. dr Lazar Saranovac<br />
+					Kabinet 102v<br />
+					E-mail: <a href="mailto:laza@el.etf.rs?subject=13E043DOS Pitanje">laza@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Domaći zadaci i projekti</h2>
+			<br />
+            
+            
+			<p> <h3>Školska 2026/27.</h3>
+				<ul>
+					<!--
+					<li> Domaći zadatak 1 - Odabiranje, frekvencijska analiza signala i FFT <a href="materijali/domaci/2025/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+					<li> Domaći zadatak 2 - Projektovanje filtara i promena učestanosti odabiranja <a href="materijali/domaci/2025/dz2.zip"><img src="images/zip.png" 
+                        width=24px height=24px></img></a></li>
+                    
+                    -->
+				</ul>
+			</p>
+            
+            
+            <!--
+			<p> <h3>Školska 2021/22.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Odabiranje, frekvencijska analiza signala, FFT i primena FFT-a <a href="materijali/domaci/2021/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Domaći zadatak 2 - Projektovanje filtara, realizacije funkcija prenosa i efekti konačne dužine reči <a href="materijali/domaci/2021/dz2.zip"><img src="images/zip.png" 
+                        width=24px height=24px></img></a></li>
+                    
+				</ul>
+			</p>
+            -->
+            <!--
+            <p> <h3>Školska 2020/21.</h3>
+				<ul>
+					<li> Domaći zadatak - Odabiranje, frekvencijska analiza signala, FFT i primena FFT-a <a href="materijali/domaci/2020/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<ul>
+                        
+                        <li> Osvojeni preliminarni poeni <a href="materijali/domaci/2020/13e043dos_20_21_dz1_rezultati.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                        
+                    </ul>
+					<br />
+                    
+                    <li> Projekat - Projektovanje filtara, realizacije funkcija prenosa i efekti konačne dužine reči <a href="materijali/domaci/2020/projekat.zip"><img src="images/zip.png" 
+					width=24px height=24px></img></a></li>
+                    
+				</ul>
+			</p>
+            
+            
+            <!--
+            <p> <h3>Školska 2019/20.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Odabiranje, frekvencijska analiza signala, FFT i primena FFT-a <a href="materijali/domaci/2019/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<ul>
+                        
+                        <li> Osvojeni preliminarni poeni <a href="materijali/domaci/2019/13e043dos_19_20_dz1_rezultati.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                        
+                    </ul>
+					<br />
+                    <li> Projekat - Projektovanje filtara, realizacije funkcija prenosa i efekti konačne dužine reči <a href="materijali/domaci/2019/projekat.zip"><img src="images/zip.png" 
+					width=24px height=24px></img></a></li>
+				</ul>
+			</p>
+            
+            
+            <p> <h3>Školska 2018/19.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Odabiranje, frekvencijska analiza signala, FFT i primena FFT-a <a href="materijali/domaci/2018/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                    
+					<li> Domaći zadatak 2 - Projektovanje IIR filtara <a href="materijali/domaci/2018/dz2.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+                    <li> Projekat - Projektovanje FIR filtara, promena učestanosti odabiranja, realizacije funkcija prenosa i efekti konačne dužine reči <a href="materijali/domaci/2018/13e043dos_projekat_zadatak.pdf"><img src="images/pdf.png" 
+					width=24px height=24px></img></a></li>
+				</ul>
+			</p>
+            
+			<p> <h3>Školska 2017/18.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Odabiranje, frekvencijska analiza signala, FFT i primena FFT-a <a href="materijali/domaci/2017/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+                    <li> Domaći zadatak 2 - Projektovanje IIR filtara <a href="materijali/domaci/2017/dz2.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+                    <li> Domaći zadatak 3 - Projektovanje FIR filtara i realizacije funkcija prenosa <a href="materijali/domaci/2017/dz3.zip"><img src="images/zip.png" 
+					width=24px height=24px></img></a></li>				
+				</ul>
+			</p>
+			
+			<p> <h3>Školska 2016/17.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Frekvencijska analiza signala i brza konvolucija <a href="materijali/domaci/2016/dz1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+					<li> Domaći zadatak 2 - Projektovanje IIR filtara <a href="materijali/domaci/2016/dz2.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					
+					<li> Domaći zadatak 3 - Projektovanje FIR filtara i realizacije funkcija prenosa <a href="materijali/domaci/2016/dz3.zip"><img src="images/zip.png" 
+					width=24px height=24px></img></a></li>
+				</ul>
+			</p>
+			
+			<p> <h3>Školska 2015/16.</h3>
+				<ul>
+					<li> Domaći zadatak 1 - Frekvencijska analiza signala <a href="materijali/domaci/2015/dz1.zip"><img src="images/zip.png" width=24px height=24px></img> </a></li>
+					<li> Domaći zadatak 2 - Projektovanje IIR filtara <a href="materijali/domaci/2015/dz2.zip"><img src="images/zip.png" width=24px height=24px></img> </a></li>
+					<li> Domaći zadatak 3 - Projektovanje FIR filtara <a href="materijali/domaci/2015/dz3.zip"><img src="images/zip.png" width=24px height=24px></img> </a></li>
+				</ul>
+			</p>
+			
+			
+			-->
+			
+
+		</div>
+	</div>
+</div>
+
+</body></html>

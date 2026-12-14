@@ -1,0 +1,122 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043DOS Predavanja</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.predavanja{ text-decoration:none; background-color:#BAD8FE; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=domaci.php><li class="domaci">Domaći zadaci i projekti</li></a>
+				<!--<a href=kolokvijumi.php><li class="kolokvijumi">Kolokvijumi</li></a>-->
+				<a href=ispiti.php><li class="ispiti">Ispiti</li></a>
+				<script>/* <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a> */</script>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E043DOS Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Prof. dr Lazar Saranovac<br />
+					Kabinet 102v<br />
+					E-mail: <a href="mailto:laza@el.etf.rs?subject=13E043DOS Pitanje">laza@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Predavanja</h2>
+							
+				<br />
+				Materijali koji prate predavanja
+				<ul>
+					<li> Diskretni signali i sistemi (osnove): beleške <a target="_blank" href="materijali/predavanja/skripta/01_diskretni_signali_i_sistemi.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Furijeova analiza: skripta <a target="_blank" href="materijali/predavanja/skripta/02_furijeova_analiza.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>	
+					<li> Odabiranje i rekonstrukcija signala: skripta <a target="_blank" href="materijali/predavanja/skripta/03_odabiranje.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>						
+					<li> Diskretna Furijeova transformacija: skripta <a target="_blank" href="materijali/predavanja/skripta/04_dft.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<ul>
+						<li> Prozorske funkcije: interaktivna prezentacija <a target="_blank" href="materijali/predavanja/skripta/04a_prozorske_funkcije_prezentacija.html"><img src="images/html.png" width=24px height=24px></img> </a></li>
+					</ul>
+					<li> Efikasno izačunavanje Diskretne Furijeove transformacije: poglavlje iz knjige prof. M. Popovića <a target="_blank" href="materijali/predavanja/knjiga/DOS5a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<ul>
+						<li> Algoritmi za računanje DFT-a: interaktivna prezentacija <a target="_blank" href="materijali/predavanja/skripta/05_fft_prezentacija.html"><img src="images/html.png" width=24px height=24px></img> </a></li>
+					</ul>
+					<li> Z i Laplasova transformacija (kratak podsetnik): prezentacija <a target="_blank" href="materijali/predavanja/skripta/06_z_i_laplasova_transformacija_prezentacija.html"><img src="images/html.png" width=24px height=24px></img> </a></li>
+				
+				</ul>
+				
+				<!--
+				Prezentacije sa predavanja
+				<ul>
+					<li> Uvod <a target="_blank" href="materijali/predavanja/casovi/01 Uvod.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Diskretna Furijeova transformacija <a target="_blank" href="materijali/predavanja/casovi/02 DFT.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>		
+					<li> Konvolucija <a target="_blank" href="materijali/predavanja/casovi/03 Konvolucija.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Prozorske funkcije <a target="_blank" href="materijali/predavanja/casovi/04 Prozorske funkcije.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Efikasno izračunavanje DFT <a target="_blank" href="materijali/predavanja/casovi/05 Efikasno izracunavanje DFT.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Projektovanje IIR digitalnih filtara <a target="_blank" href="materijali/predavanja/casovi/06 Projektovanje IIR digitalnih filtara.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Projektovanje FIR digitalnih filtara <a target="_blank" href="materijali/predavanja/casovi/07 Projektovanje FIR digitalnih filtara.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Realizacija diskretnih sistema <a target="_blank" href="materijali/predavanja/casovi/08 Realizacija diskretnih sistema.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					<li> Konačna dužina digitalne reči <a target="_blank" href="materijali/predavanja/casovi/09 Konacna duzina digitalne reci.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>					
+					
+                    
+				</ul>
+				
+				<br />
+				-->
+				Preporučena literatura:
+				<ul>
+					<li> Miodrag Popović, <i>Digitalna obrada signala</i>, Akademska misao, Beograd, 2003.</li>
+					<li> Alan V. Oppenheim, Ronald W. Schafer, <i>Discrete-Time Signal Processing</i>, 3rd ed. Prentice-Hall, 2009. <a target="_blank" href="https://ocw.mit.edu/courses/res-6-dtsp-discrete-time-signal-processing/mitres_6-dtsp_s26_thirdedition.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Paolo Prandoni, Martin Vetterli, <i>Signal Processing for Communications</i>, EPFL Press, 2008. <a target="_blank" href="https://www.sp4comm.org/docs/sp4comm_corrected.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+				</ul>
+			
+				Poglavlja iz knjige <i>Digitalna obrada signala</i> prof. Miodraga Popovića
+				<ul>
+					<li> Diskretna Furijeova transformacija <a target="_blank" href="materijali/predavanja/knjiga/DOS4a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Efikasno izačunavanje Diskretne Furijeove transformacije <a target="_blank" href="materijali/predavanja/knjiga/DOS5a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Sinteza sistema sa beskonačnim impulsnim odzivom <a target="_blank" href="materijali/predavanja/knjiga/DOS8a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Sinteza sistema sa konačnim impulsnim odzivom <a target="_blank" href="materijali/predavanja/knjiga/DOS9a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Uticaj konačne dužine reči na karakteristike sistema <a target="_blank" href="materijali/predavanja/knjiga/DOS16a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> Strukture za realizaciju diskretnih sistema <a target="_blank" href="materijali/predavanja/knjiga/DOS7a.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+				</ul>
+			<br />
+			
+		</div>
+	</div>
+</div>
+
+</body></html>

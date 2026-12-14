@@ -1,0 +1,353 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043DOS Početna</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.index{ text-decoration:none; background-color:#BAD8FE; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=domaci.php><li class="domaci">Domaći zadaci i projekti</li></a>
+				<!--<a href=kolokvijumi.php><li class="kolokvijumi">Kolokvijumi</li></a>-->
+				<a href=ispiti.php><li class="ispiti">Ispiti</li></a>
+				<script>/* <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a> */</script>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E043DOS Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Prof. dr Lazar Saranovac<br />
+					Kabinet 102v<br />
+					E-mail: <a href="mailto:laza@el.etf.rs?subject=13E043DOS Pitanje">laza@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+				
+			<p>
+				<b>Šifra predmeta: 19E043DOS</b><br /> 
+				
+				<br />
+				
+				<b>Digitalna obrada signala</b> je obavezan predmet u petom semestru Odseka za elektroniku. Za uspešno praćenje predmeta potrebno je predznanje iz Signala i sistema. <br />
+				
+				<br />
+
+				<b>Program predmeta: </b> <a href="program.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a> <br />
+			</p>
+			
+			<br />
+			
+			<h3> Obaveštenja: </h3> 
+				
+			<p>	
+                <ul>
+					<li><b>5.12.2026.</b> <font color="#001766">Prvi domaći zadatak je objavljen na platformi MS Teams. Sve informacije i potrebni fajlovi su dostupni tamo.</font>
+					</li>
+                    <br />
+				
+					<li><b>30.11.2026.</b> <font color="#001766">U sredu, 2.12. od 8 č, u sali 55, biće održana nadoknada časova vežbi koja će biti iskorišćena za predavanja. Dodatno, 
+						u ponedeljak, 7.12. od 8 č, u sali Lola 1, biće održan dodatni čas predavanja pre regularnog termina.</font>
+					</li>
+                    <br />
+				
+					<li><b>9.11.2026.</b> <font color="#001766"> <a href="rezultati/testovi/test1_2026_rezultati.pdf"> Rezultati prvog testa.</a> Zainteresovani za uvid treba da se jave mejlom do četvrtka u 12.00. 
+						</font></li>
+                    <br />
+				
+					<li><b>3.11.2026.</b> <font color="#001766">Prvi test će biti održan u ponedeljak 9.11. u 8.30 u sali Lola-amfiteatar.</font>
+					</li>
+                    <br />
+				
+					<li><b>23.10.2026.</b> <font color="#001766">Predavanja planirana za ponedeljak 26.10. neće biti održana. Nadoknada će se održati u petak 30.10. u 17 č u sali 313.</font>
+					</li>
+                    <br />
+				
+					<li><b>30.9.2026.</b> <font color="#001766"> Dobrodošli na kurs Digitalna obrada signala u školskoj 2026/27! <br /> <br/>
+                        Predavanja i vežbe će se održavati uživo prema rasporedu časova.
+						
+                        <br /> <br/>
+						
+                        Pratiti sajt za sva dodatna obaveštenja.
+						
+                        <br /> <br/>
+						
+                        Za potrebe obaveštavanja, koristiće se i MS Teams grupa dostupna na 
+						<a href="https://teams.microsoft.com/l/team/19%3AFcrXYpHLe7pmbkDqe1pfTyZXCEOBbfx8nQJFPaVApMI1%40thread.tacv2/conversations?groupId=25813e0a-1048-4a9c-8f98-86a0d35a841d&tenantId=1774ef2e-9c62-478a-8d3a-fd2a495547ba">linku</a>.
+						Eventualna hitna obaveštenja će biti objavljivana samo u Teams grupi. Obratiti pažnju da ni jedan kanal ne ostane "hidden". 
+						Molimo studente da ne šalju zahteve za učlanjenje u prošlogodišnju grupu.
+						
+                        </font>
+                    </li>
+                    <br/>
+				
+					<!--
+					<li><b>21.9.2026.</b> <font color="#001766"> <a href="rezultati/ispiti/septembar_2026_rezultati.pdf"> Rezultati ispita u septembarskom roku.</a> 
+						</font></li>
+                    <br />
+								
+					<li><b>21.9.2026.</b> <font color="#001766"> Odbrane i usmeni su u paviljonu Rašović u kancelariji 20. Raspored je sledeći:
+                        <br/>
+                        <br/><b>Utorak 22.9.2026.</b>
+                        <br/>
+						
+						10.00      <br/>
+						Čedomir Jokić <br/>
+						Jelena Dragoslavić <br/>
+						Luka Ćirković <br/>
+						<br/>
+								  
+						10.20      <br/>
+						Ema Guskić <br/>
+						Aleksa Artiko <br/>
+						<br/>
+						
+                    </font></li>
+                    <br />
+				
+					<li><b>8.9.2026.</b> <font color="#001766"> <a href="rezultati/ispiti/avgust_2026_rezultati.pdf"> Rezultati ispita u avgustovskom roku.</a> 
+						</font></li>
+                    <br />
+								
+					<li><b>8.9.2026.</b> <font color="#001766"> Odbrane i usmeni su u paviljonu Rašović u kancelariji 20. Raspored je sledeći:
+                        <br/>
+                        <br/><b>Sreda 9.9.2026.</b>
+                        <br/>
+						
+						9.10      <br/>
+						Tamara Vitiz <br/>
+						Jovana Каrišić <br/>
+						Mina Denović <br/>
+						<br/>
+								  
+						9.30      <br/>
+						Sanja Ćurčić <br/>
+						Maksim Kostadinov <br/>
+						Mateja Radičević <br/>
+						<br/>
+						
+						9.50      <br/>
+						Tamara Vulović <br/>
+						Vojin Stevanović <br/>
+						Jovan Knežević<br/>
+					    <br/>
+						
+						10.10      <br/>
+						Jelena Bešević <br/>
+						Kristina Babić<br/>
+						Anđela Pantelić<br/>
+						<br/>
+						
+						10.30      <br/>
+						Sofija Mladenović <br/>
+						Jana Todorović<br/>
+						Tijana Katić<br/>
+						<br/>
+						
+						10.50      <br/>
+						Mina Milenković <br/>
+						Ema Guskić<br/>
+						<br/>
+						
+                    </font></li>
+                    <br />
+				
+					<li><b>26.07.2026.</b> <font color="#001766"> <a href="rezultati/ispiti/jul_2026_rezultati.pdf"> Rezultati ispita u julskom roku.</a> 
+						</font></li>
+                    <br />
+								
+					<li><b>26.07.2026.</b> <font color="#001766"> Odbrane su u paviljonu Rašović u kancelariji 20. Raspored je sledeći:
+                        <br/>
+                        <br/><b>Ponedeljak 27.07.2026.</b>
+                        <br/>
+						
+						8.30      <br/>
+						Čedomir Jokić <br/>
+						Petar Kujučev <br/>
+						<br/>
+								  
+						8.50      <br/>
+						Iva Đondović <br/>
+						Milan Novaković <br/>
+						<br/>
+						
+						9.10      <br/>
+						Sara Rokvić <br/>
+						Jovana Gajić <br/>
+					    <br/>
+						
+						9.30      <br/>
+						Andrej Donev <br/>
+						<br/>
+						
+                    </font></li>
+                    <br />
+				
+				
+					<li><b>15.03.2026.</b> <font color="#001766"> <a href="rezultati/ispiti/februar_2026_rezultati.pdf"> Rezultati ispita u februarskom roku.</a> 
+						</font></li>
+                    <br />
+				
+					<li><b>12.3.2026.</b> <font color="#001766"> Rezultati pismenog dela ispita u februarskom roku biće objavljeni u nedelju 15.3. <br/>
+						<br/>
+						Odbrane domaćih i usmeni su u paviljonu Rašović u kancelariji 20. 
+						Raspored je sledeći (izvinjavam se zbog jedino brojeva indeksa, skriptu za imena me mrzelo da pišem):
+                        
+						<br/>
+                        <br/><b>Ponedeljak 16.3.2026.</b>
+                        <br/>
+						8.00      <br/> 
+						2019_0544 <br/> 
+						2021_0393 <br/>                                              
+								  <br/> 
+						8.20      <br/>     
+						2021_0426 <br/>                                              
+						2021_0560 <br/> 
+								  <br/> 
+						8.40      <br/>                                        
+						2021_0681 <br/>                                              
+						2022_0202 <br/>                                              
+								  <br/> 
+						9.00      <br/> 
+						2022_0350 <br/>                                              
+						2022_0359 <br/>                                              
+								  <br/> 
+						9.20      <br/> 
+						2022_0401 <br/>                                              
+						2022_0407 <br/>                                              
+								  <br/>
+						9.40      <br/> 
+						2022_0504 <br/>                                              
+						2022_0515 <br/>
+						          <br/>
+						10.00     <br/> 
+						2022_0585 <br/>                                              
+						2022_0647 <br/>                                              
+								  <br/> 
+						10.20     <br/> 
+						2023_0015 <br/>                                              
+						2023_0040 <br/>
+            					  <br/> 
+						10.40      <br/> 
+						2023_0157 <br/>                                              
+						2023_0164 <br/>                                              
+						<br/>
+                        <br/><b>Utorak 17.3.2026.</b>
+                        <br/>           
+						8.00      <br/>
+						2023_0258 <br/>                                              
+						2023_0303 <br/>                                              
+								  <br/> 
+						8.20      <br/> 
+						2023_0341 <br/>                                              
+						2023_0567 <br/>                                              
+								  <br/> 
+						8.40     <br/> 
+						2023_0589 <br/>                                              
+						2023_0714 <br/>
+                    </font></li>
+                    <br />
+				
+					<li><b>23.02.2026.</b> <font color="#001766"> <a href="rezultati/ispiti/januar_2026_rezultati.pdf"> Rezultati ispita u januarskom roku.</a> 
+						Sve informacije o uvidu date su u dokumentu. </font></li>
+                    <br />
+				
+					<li><b>23.02.2026.</b> <font color="#001766"> Odbrane su u paviljonu Rašović u kancelariji 20. Raspored je sledeći:
+                        <br/>
+                        <br/><b>Utorak 24.02.2026.</b>
+                        <br/>
+						
+						8.20      <br/>
+						Luka Smolović <br/>
+						Vojin Vukčević <br/>
+								  <br/>
+						8.45      <br/>
+						Ilija Mladenović <br/>
+						
+                    </font></li>
+                    <br />
+				
+					<li><b>4.2.2026.</b> <font color="#001766"> Na stranici Domaći zadaci je objavljen drugi domaći zadatak. 
+						Rešenje domaćeg zadatka se mora poslati najmanje 5 dana pre ispita u ispitnom roku u kome se polaže. 
+						<b>Posebno, u januarskom ispitnom roku je ovaj rok 21.2.2026. u 23.59, a u februarskom ispitnom roku do
+						dana ispita.</b> </font>
+                    </li>
+					<br />
+					
+					<li><b>06.01.2026.</b> <font color="#001766"> Prvi domaći zadatak je dopunjen četvrtim delom.</font>
+                    </li>
+					<br />
+				
+					<li><b>31.12.2025.</b> <font color="#001766"> Na stranici Domaći zadaci je objavljen prvi domaći zadatak. Rok za slanje rešenja je <b>nedelja, 25.01. u 23:59</b>. 
+                        Kašnjenje povlači negativnih 2 poena po danu kašnjenja. Napomena: Četvrti deo domaćeg zadatka biće objavljen za nekoliko dana.</font>
+                    </li>
+					<br />
+				
+					<li><b>3.11.2025.</b> <font color="#001766"> Dobrodošli na kurs Digitalna obrada signala u školskoj 2025/26! <br /> <br/>
+                        Predavanja i vežbe će se održavati uživo prema rasporedu časova.
+						
+                        <br /> <br/>
+						
+                        Pratiti sajt za sva dodatna obaveštenja.
+						
+                        <br /> <br/>
+						
+                        Za potrebe obaveštavanja, koristiće se i MS Teams grupa dostupna na 
+						<a href="https://teams.microsoft.com/l/team/19%3A4qrooffdmt0jNo6zxwHAA8vQXuRYXj0RoI5BMmwhZ8U1%40thread.tacv2/conversations?groupId=77dcf351-9abd-4c15-a033-54f2a26b0b10&tenantId=1774ef2e-9c62-478a-8d3a-fd2a495547ba">linku</a>.
+						Molimo studente da ne šalju zahteve za učlanjenje u prošlogodišnju grupu.
+						
+                        </font>
+                    </li>
+                    <br/>
+					
+					
+                
+                    
+                    
+                    -->
+                    
+				</ul>
+				<br />
+			
+			</p>
+		</div>
+	</div>
+</div>
+
+</body></html>

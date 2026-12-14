@@ -1,0 +1,225 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>13E043DOS Vežbe</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.vezbe{ text-decoration:none; background-color:#BAD8FE; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=domaci.php><li class="domaci">Domaći zadaci i projekti</li></a>
+				<!--<a href=kolokvijumi.php><li class="kolokvijumi">Kolokvijumi</li></a>-->
+				<a href=ispiti.php><li class="ispiti">Ispiti</li></a>
+				<script>/* <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a> */</script>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E043DOS Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Prof. dr Lazar Saranovac<br />
+					Kabinet 102v<br />
+					E-mail: <a href="mailto:laza@el.etf.rs?subject=13E043DOS Pitanje">laza@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Vežbe</h2>
+			<br />
+			<!--
+			<p> <a target="_blank" href="spiskovi/spisak_studenata_2017.pdf"> Raspored studenata po terminima za vežbe </a>
+				<ul>
+					Dozvoljena je zamena termina između studenata bez prethodnog obaveštenja asistenta. Vežbe se održavaju u Računskom centru svakog utorka.					
+				</ul>
+			</p>
+			
+			<p> <h3>Priručnici za <i>MATLAB</i></h3>
+				<ul>
+					<li> Priručnik za <i>MATLAB</i> sa predmeta Signali i sistemi <a target="_blank" href="materijali/vezbe/matlab-uputstvo.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+					<li> <i>Introduction to MATLAB - Northwestern University</i> <a target="_blank" href="materijali/vezbe/introduction-to-matlab.pdf"><img src="images/pdf.png" width=24px height=24px></img> </a></li>
+				</ul>
+			</p>
+           
+            
+            
+            <p> <h3>Uputstva</h3>
+				<ul>
+					<li> Uputstvo za instalaciju softvera <a target="_blank" href="materijali/vezbe/UputstvoZaInstalacijuSoftvera.zip"><img src="images/zip.png" width=24px height=24px></img> </a></li>
+				</ul>
+			</p>
+            
+             -->
+            
+            <p> <h3>Korisni linkovi</h3>
+				<ul>
+					<li> Interaktivni sajt DSPIllustrations <a target="_blank" href="https://dspillustrations.com">https://dspillustrations.com</a></li>
+                    <li> Interaktivni sajt za analizu i projektovanje filtara <a target="_blank" href="http://www.micromodeler.com/dsp/">http://www.micromodeler.com/dsp/</a></li>
+				</ul>
+			</p>
+            
+            <p> <h3>Materijali za časove</h3>
+				
+				<br/>
+				<br/>
+				<b>Napomena</b>: HTML fajlovi su generisani iz starih materijala i potencijalno se razlikuju od Notebooka.
+				<br/>
+				<br/>
+				
+				<ul>
+                    <li> Uvodna prezentacija <a href="materijali/vezbe/2020/00_Uvod.ppsx"><img src="images/ppt.png" width=24px height=24px></img></a></li>
+                	
+                    <li> Uvod u Pajton
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/01_Uvod_u_Pajton/01_Uvod_u_Pajton.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/01_Uvod_u_Pajton/html/uvodUPython.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    <li> Osnovne operacije nad signalima i konvolucija
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/02_Osnovne_operacije/02_Osnovne_operacije.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/02_Osnovne_operacije/html/osnovneOperacije.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Odabiranje i rekonstrukcija signala
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/03_Odabiranje_i_rekonstrukcija/03_Odabiranje_i_rekonstrukcija.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+							<li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/03_Odabiranje_i_rekonstrukcija/html/odabiranjeSignala.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Diskretna Furijeova transformacija
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/04_Diskretna_Furijeova_transformacija/04_Diskretna_Furijeova_transformacija.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/04_Diskretna_Furijeova_transformacija/html/diskretnaFurijeovaTransformacija.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Prozorske funkcije
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/05_Prozorske_funkcije/05_Prozorske_funkcije.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/05_Prozorske_funkcije/html/prozorskeFunkcije.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                            <li> Prezentacija <a href="materijali/vezbe/2020/05_DFT_i_prozorske_funkcije.ppsx"><img src="images/ppt.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Primena diskretne Furijeove transformacije
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/06_Primena_DFT-a/06_Primena_DFT-a.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/06_Primena_DFT-a/html/primenaDfta.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Prenosne funkcije i uvod u IIR sisteme
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/07_Prenosne_funkcije/07_Prenosne_funkcije.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/07_Prenosne_funkcije/html/prenosneFunkcije.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+                    <li> Projektovanje filtara sa beskonačnim impulsnim odzivom (IIR)
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/08_IIR_filtri/08_IIR_filtri.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/08_IIR_filtri/html/iirFiltri.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    
+					
+                    <li> Projektovanje filtara sa konačnim impulsnim odzivom (FIR)
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2025/09_FIR_filtri/09_FIR_filtri.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/09_FIR_filtri/html/firFiltri.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    <!--
+                    
+                    <li> Realizacije funkcija prenosa
+                        <ul>
+                            <li> Notebook </i> <a href="materijali/vezbe/2020/10_Realizacije/10_Realizacije.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                            <li> HTML </i> <a target="_blank" href="materijali/vezbe/2020/10_Realizacije/html/realizacije.html"><img src="images/html.png" width=24px height=24px></img></a></li>
+                        </ul>
+                    </li>
+                    -->
+				</ul>
+			</p>
+            
+            
+			<!--
+			<p> <h3>Materijali za časove</h3>
+				<ul>
+                    <li> Čas 1  <a href="materijali/vezbe/2019/cas01_uvod.ppsx"><img src="images/ppt.png" width=24px height=24px></img></a></li>
+                	<li> Časovi 2 i 3  <a href="materijali/vezbe/2019/cas02_03.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 4  <a href="materijali/vezbe/2019/cas04.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                	<li> Čas 5  <a href="materijali/vezbe/2019/cas05.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                    <li> Čas 6  <a href="materijali/vezbe/2019/cas06.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Časovi 7 i 8  <a href="materijali/vezbe/2019/cas07_08.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 9  <a href="materijali/vezbe/2019/cas09.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 10  <a href="materijali/vezbe/2019/cas10.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 11  <a href="materijali/vezbe/2019/cas11.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 12  <a href="materijali/vezbe/2019/cas12.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 13  <a href="materijali/vezbe/2019/cas13.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Čas 14  <a href="materijali/vezbe/2019/cas14.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                    
+				</ul>
+			</p>
+            
+            -->
+			
+			<br />
+			
+			<p>
+			  Materijali za vežbe biće postavljani na sajtu u toku školske godine. <br />
+			  Mole se studenti da ukoliko uoče neke nepravilnosti prijave iste na <a href="mailto:petrovicv@etf.rs?subject=DOS nepravilnosti u zadacima">mejl</a>. Hvala.
+			</p>
+			<br />
+			
+			<!--
+			
+			<p>Dodatna literatura:
+				<ul>
+					<li> Miodrag Popović, Aleksandra Mojsilović, <i>Digitalna obrada signala – računske vežbe i simulacije u
+					MATLAB-u</i>, Nauka, Beograd, 1996.</li>
+				</ul>
+			</p>
+			-->
+
+		</div>
+	</div>
+</div>
+
+</body></html>

@@ -1,0 +1,72 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>Korisni linkovi</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.linkovi{ text-decoration:none; background-color:#BAD8FE; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=domaci.php><li class="domaci">Domaći zadaci i projekti</li></a>
+				<!--<a href=kolokvijumi.php><li class="kolokvijumi">Kolokvijumi</li></a>-->
+				<a href=ispiti.php><li class="ispiti">Ispiti</li></a>
+				<script>/* <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a> */</script>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E043DOS Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Prof. dr Lazar Saranovac<br />
+					Kabinet 102v<br />
+					E-mail: <a href="mailto:laza@el.etf.rs?subject=13E043DOS Pitanje">laza@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Korisni linkovi
+
+			<ul>
+				<li><a href="http://ozark.hendrix.edu/~burch/logisim/">Logisim simulator</a></li>
+
+			</ul>
+		</div>
+	</div>
+</div>
+
+</body></html>
