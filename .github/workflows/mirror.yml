@@ -2,7 +2,10 @@ name: Update archive
 run-name: ${{ github.event_name == 'schedule' && 'Automatic fetch' || github.event_name == 'push' && 'Publish after commit' || format('Manual {0}', inputs.site) }}
 on:
   schedule:
-    - cron: "17 1 * * *"   # once a day; sites.txt decides what is fetched
+    # sites.txt decides what each of these fetches (times are UTC)
+    - cron: "17 1 * * *"      # 6h, 12h, daily, weekly (Mondays)
+    - cron: "17 13 * * *"     # 6h, 12h
+    - cron: "17 7,19 * * *"   # 6h
   push:                    # republishes only, never fetches
     branches: [main]
     paths: [sites.txt, mirror.py, unlock.html, README.md]
@@ -28,6 +31,7 @@ jobs:
       - run: pip install -r requirements.txt
       - id: p
         env:
+          CRON: ${{ github.event.schedule }}
           SITE: ${{ github.event_name == 'schedule' && 'scheduled' || github.event_name == 'push' && 'publish' || inputs.site }}
         run: |
           for b in $(git ls-remote --heads origin 'data-*' | sed 's#.*refs/heads/data-##'); do
