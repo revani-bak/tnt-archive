@@ -1,5 +1,6 @@
 # One site per line:  folder = Name shown on the home page
 # Edit the text after "=". Sites found automatically can be named by adding a line.
 oe3ee = Energetska elektronika
-oe2em = Električna merenja | 6h
-oe3ae = Analogna elektronika 2 | daily
+oe2em = Električna merenja
+oe3ae = Analogna elektronika 2
+19e043dos = Digitalna obrada signala
