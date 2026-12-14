@@ -1,0 +1,48 @@
+<html><head>
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+
+<title>
+Energetska elektronika, animacije
+</title>
+
+</head>
+
+
+  
+<body style="font-family: monospace;" bgcolor="#D1D0CE">
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<h2>
+ENERGETSKA ELEKTRONIKA, ANIMACIJE
+</h2>
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<ol>
+
+<li>
+<a style="font-weight: bold;" href="buck-openloop.gif">neregulisani buck konvertor</a>, <a style="font-weight: bold;" href="buck_openloop.zip">source</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="buck-regulated.gif">regulisani buck konvertor</a>, <a style="font-weight: bold;" href="buck_regulated.zip">source</a>
+</li>
+
+
+<li>
+<a style="font-weight: bold;" href="buck-synchronous.gif">sinhroni buck konvertor</a>, <a style="font-weight: bold;" href="buck_synchronous.zip">source</a>
+</li>
+
+</ol>
+
+<hr style="width: 100%; height: 2px;">
+  
+
+
+</body></html>

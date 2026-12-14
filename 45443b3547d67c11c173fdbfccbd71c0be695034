@@ -1,0 +1,159 @@
+<html>
+
+<head>
+
+
+<title>
+EE
+</title>
+  
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+</head>
+
+<body style="font-family: monospace;" bgcolor="#D1D0CE">
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<h2> <!style="text-align: center">
+ENERGETSKA ELEKTRONIKA
+</h2>
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<b>Predavanja i vežbe: dr Predrag Pejović, red. prof, <a href="mailto:peja@etf.rs">peja@etf.rs</a>, <a href="http://tnt.etf.rs/%7Epeja">http://tnt.etf.rs/~peja</a></b>
+</p>
+
+<hr style="width: 100%; height: 2px;">
+
+<b>
+<p>
+Sajtovi predmeta (mirror):
+</p>
+<ol>
+<li> <a href="http://tnt.etf.rs/~oe3ee">http://tnt.etf.rs/~oe3ee</a></li>
+<li> <a href="http://peja.freedombox.rocks/EE">http://peja.freedombox.rocks/EE</a></li>
+<li> <a href="http://pejovic.freedombox.rocks/EE">http://pejovic.freedombox.rocks/EE</a></li>
+</ol>
+</b>
+
+<hr style="width: 100%; height: 2px;">
+
+
+<!---hr style="width: 100%; height: 2px;"--->
+
+
+<!---p>
+<b>
+Školske 2021/2022. godine nastava iz predmeta Energetska elektronika će se izvoditi online. Sve informacije o predmetu i nastavni materijali će biti dostupni na sajtu predmeta <a href="http://tnt.etf.rs/~oe3ee">http://tnt.etf.rs/~oe3ee</a> koji ima kopiju na <a href="http://peja.freedombox.rocks/EE">http://peja.freedombox.rocks/EE</a>. Microsoft Teams neće biti korišćen za potrebe ovog predmeta.<br>
+</b>
+</p>
+
+<hr style="width: 100%; height: 2px;"--->
+
+<b>
+<p>
+Septembar 2026, <a href="ee-2026-09-rez.pdf">rezultati ispita</a>. Uvid u radove: petak, 18.09.2026, 11:00, najava e-mail-om do tada.
+</p>
+</b>
+
+<!---b>
+<p>
+<a href="ee-2025-01-rez.pdf">Rok #1 u 2025, rezultati ispita.</a> Uvid u radove: ponedeljak 25.08.2025. u 17:00, 102 levo ili e-mail do utorka 26.08.2025. u 08:00.
+</p>
+</b--->
+
+<hr style="width: 100%; height: 2px;">
+
+<b>
+<p>
+<a href="ee-2026-kol-rez.pdf">Rezultati kolokvijuma, 2026</a>. Rezultati važe do kraja školske godine.
+</p>
+</b>
+
+<hr style="width: 100%; height: 2px;">
+
+<!---p>
+<b>
+<Zbog novonastalih okolnosti organizacija nastave se neznatno menja tako što kolokvijum tokom semestra neće biti održan, a poeni koje nosi će moći da se ostvare u sklopu ispita na svakom ispitnom roku tokom godine. Zadaci će po temama biti u standardnom rasporedu:
+<ol>
+<li>neizolovani dc/dc konvertori (10 poena)</li>
+<li>izolovani dc/dc konvertori (10 poena)</li>
+<li>ispravljači (10 poena)</li>
+<li>invertori (10 poena)</li>
+</ol>
+gde zadaci 1 i 2 predstavljaju materijal koji je ranije pokrivao kolokvijum, a zadaci 3 i 4 su i ranije bili ispit. Zbir poena se na opseg 0-100 skalira množenjem sa 2.5. Laboratorijske vežbe neće biti održane, a zainteresovani studenti će kroz projekte i diplomske radove moći da steknu praktična znanja i iskustvo u radu u laboratoriji. Ukratko, izmena u odnosu na ustaljeni način polaganja ispita nema.
+</b>
+</p--->
+
+<!---b>
+<p>
+Jul 2019, rezultati ispita i uvid u radove: utorak 09.07.2019, 15:00, 102 levo.
+Februar 2020, <a href="ee-2020-02-rez.pdf">rezultati ispita</a>. Uvid u radove: četvrtak 30.01.2020, 12:00, 102 levo.
+</p>
+</b>
+
+<!---b>Februar 2019, <a href="ee-2019-02-rez.pdf">rezultati</a>. Uvid u radove: utorak, 05.02.2019, 10:00, 102 levo.</b>
+
+<hr style="width: 100%; height: 2px;">
+
+<b><a href="ee-2019-kol.pdf">Kolokvijum 2019, rezultati</a></b>
+
+<hr style="width: 100%; height: 2px;">
+
+<b><a href="ee-2019-lab-short.pdf">Laboratorijske vežbe 2019, rezultati</a></b>
+
+<hr style="width: 100%; height: 2px;"--->
+
+<!---hr style="width: 100%; height: 2px;">
+
+<b>
+OBAVEŠTENJE: Sva predavanja su dostupna online. Tako će i ostati. Konsultacije: e-mail <a href="mailto:peja@etf.rs">peja@etf.rs</a>.
+</b--->
+
+<!---style="color:red;"--->
+
+<p>
+<b><a style="font-weight: bold;" href="predavanja.html">PREDAVANJA</a></b>
+</p>
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<b><a style="font-weight: bold;" href="beleske.html">BELEŠKE ZA PREDAVANJA</a></b>
+</p>
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<a style="font-weight: bold;" href="animacije.html">animacije</a>
+</p>
+
+<hr style="width: 100%; height: 2px;">
+
+<p>
+<a style="font-weight: bold;" href="3f.pdf">trofazni sistem napona, template</a>
+</p>
+
+<hr style="width: 100%; height: 2px;">
+
+<a href="ee-2015-kol.pdf">primer zadataka za kolokvijum</a><br>
+<a href="ee-2013-kol-resenje-1.pdf">primer rešenja #1</a><br>
+<a href="ee-2013-kol-resenje-3.pdf">primer rešenja #2</a><br>
+
+<br>
+
+<a href="ee-2015-06.pdf">primer zadataka za ispit</a><br>
+<a href="res-3-1.pdf">primer rešenja #3</a><br>
+<a href="res-4-1.pdf">primer rešenja #4</a><br>
+
+<hr style="width: 100%; height: 2px;">
+
+</body>
+
+</html>
+

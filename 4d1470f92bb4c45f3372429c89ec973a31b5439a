@@ -1,0 +1,235 @@
+<html><head>
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type">
+
+<title>
+Energetska elektronika, beleške za predavanja
+</title>
+
+</head>
+
+
+  
+<body style="font-family: monospace;" bgcolor="#D1D0CE">
+
+
+
+<hr style="width: 100%; height: 2px;">
+
+<h2>
+ENERGETSKA ELEKTRONIKA, BELEŠKE ZA PREDAVANJA
+</h2>
+
+<!---hr style="width: 100%; height: 2px;">
+
+<p><b> Kako je sve počelo možete videti <a href="https://thesis.library.caltech.edu/1157/">ovde</a>.</b></p> --->
+
+<hr style="width: 100%; height: 2px;">
+
+<ol>
+
+<li>
+<a style="font-weight: bold;" href="uvod.pdf">Uvod</a>
+
+<ol>
+<li>Dopunski materijal: <a href="https://zenodo.org/records/10036475/files/degeneracija-primeri.pdf?download=1">Algebarska degeneracija u električnim kolima: jedan minimalan i dva trivijalna primera</a>, <a href="https://doi.org/10.5281/zenodo.10036475"><img src="zenodo.10036475.svg" alt="DOI" height="12"></a><br> </li>
+</ol>
+
+</li>
+
+<li>
+<a style="font-weight: bold;" href="osnovni_konvertori_new.pdf">Osnovni konvertori, zastarelo 1</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="uporedna-analiza.pdf">Uporedna analiza osnovnih konvertora, zastarelo 2</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/record/3928269/files/osnovni_konvertori_new.pdf?download=1">Osnovni konvertori, novo, pokriva prethodne dve teme</a> <a href="https://doi.org/10.5281/zenodo.3928269"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.3928269.svg" alt="DOI" height="12"></a>
+
+<br>
+
+<a href="ee-2026-04-24-dopuna.pdf">Dopuna predavanja od 24.04.2026.</a>
+
+</li>
+
+<li>
+<a style="font-weight: bold;" href="flyback_konvertor.pdf">Flyback konvertor</a>
+<br>
+<a href="flyback2-rasipanje.pdf">Dopuna predavanja od 08.05.2026. prema sugestiji studentkinje Gorane Rudan</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/record/3830918/files/forward_konvertor.pdf?download=1">Forward konvertor</a> <a href="https://doi.org/10.5281/zenodo.3830918"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.3830918.svg" alt="DOI" height="12"></a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/record/3762651/files/pushpull_konvertor.pdf?download=1">Push-Pull konvertor</a> <a href="https://doi.org/10.5281/zenodo.3762651"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.3762651.svg" alt="DOI" height="12"></a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/record/3773446/files/fullbridge_konvertor.pdf?download=1">Full Bridge konvertor</a> <a href="https://doi.org/10.5281/zenodo.3773446"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.3773446.svg" alt="DOI" height="12"></a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/record/3819229/files/halfbridge_konvertor.pdf?download=1">Half Bridge konvertor</a> <a href="https://doi.org/10.5281/zenodo.3819229"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.3819229.svg" alt="DOI" height="12"></a>
+</li>
+
+<!---li>
+<a href="isolated_boost_konvertor.pdf">Izolovani boost konvertor</a>
+</li--->
+
+<li>
+<a href="Cukov_konvertor.pdf">Ćukov konvertor</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="pobuda.pdf">Pobuda prekidačkih tranzistora</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="esr-C.pdf">Određivanje parametara kondenzatora</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="https://zenodo.org/records/19646623/files/magnetic-components.pdf?download=1">Magnetske komponente, neformalni pristup</a> <a href="https://doi.org/10.5281/zenodo.19646623"><img src="zenodo.19646623.svg" alt="DOI" height="12"></a>
+</li>
+
+
+<li>
+<a href="upravljanje.pdf">Upravljanje konvertorima</a>
+</li>
+
+<li>
+<a href="basic-controls.pdf"><b>Upravljanje konvertorima, tabela funkcija prenosa, advanced</b></a>
+</li>
+
+<li>
+<a href="merenje-struje.pdf">Merenje struje</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="ispravljaci_uvod.pdf">Ispravljači, uvod</a>
+</li>
+
+<li>
+<a href="tiristori.pdf">Tiristori (radna verzija)</a>
+</li>
+<ol>
+<li>
+<a href="dimmer/dimmer.pdf">Regulacija snage rezistivnog potrošača, izvođenje, pdf</a>
+</li>
+<li>
+<a href="dimmer/dimmer.wxm">Regulacija snage rezistivnog potrošača, izvođenje, wxMaxima</a>
+</li>
+</ol>
+
+<li>
+<a href="monofazni_ispravljaci.pdf">Monofazni ispravljači</a><br>
+(<a href="https://www.pes.ee.ethz.ch/uploads/tx_ethpublications/1_Single_phase_Full_Wave_JWK.pdf">dopunski materijal, advanced</a>)
+<ol>
+<li>
+<a href="full-control/full-control.pdf">Potpuno kontrolisani tiristorski most, izvođenje, pdf</a>
+</li>
+<li>
+<a href="full-control/full-control.wxm">Potpuno kontrolisani tiristorski most, izvođenje, wxMaxima</a>
+</li>
+<li>
+<a href="half-control/half-control.pdf">Polukontrolisani tiristorski most, izvođenje, pdf</a>
+</li>
+<li>
+<a href="half-control/half-control.wxm">Polukontrolisani tiristorski most, izvođenje, wxMaxima</a>
+</li>
+</ol>
+</li>
+
+<li>
+<a href="crec.pdf">Kapacitivno spregnuti ispravljači, dopunski materijal, advanced</a><br>
+GNU Octave simulacije: <a href="crhw.m">crhw.m</a> <a href="crfw.m">crfw.m</a>
+</li>
+
+<li>
+<a href="trofazni_ispravljaci.pdf">Trofazni ispravljači</a><br>
+(<a style="font-weight: bold;" href="ee-3phdb.pdf">prezentacija</a>, <a style="font-weight: bold;" href="ee-3phdb-handout.pdf">handouts</a>)<br>
+<!---(<a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.823.8355&rep=rep1&type=pdf">dopunski materijal, advanced, #1</a>)<br>--->
+(<a href="https://www.pes-publications.ee.ethz.ch/uploads/tx_ethpublications/pejovic-kolar-final-1.pdf">dopunski materijal, advanced, #1</a>)<br>
+(<a href="https://zenodo.org/record/4032220/files/animation-3ph.mp4?download=1">animacija, advanced, #2</a>, <a href="https://doi.org/10.5281/zenodo.4032220"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4032220.svg" alt="DOI" height="12"></a>)
+</li>
+
+<li>
+<a style="font-weight: bold;" href="template-examples.pdf">Primeri primene template za trofazne sisteme</a><br>
+<a style="font-weight: bold;" href="3f.pdf">trofazni sistem napona, template</a>
+</li>
+
+<li>
+<a href="invpdf.pdf"><b>Invertori</b></a> <b>(menjaće se u skladu sa radovima koji slede)</b><br>
+</li>
+
+<ol>
+
+<li>
+<b>NOVO: Spasoje Mirić, Uroš Borović, Predrag Pejović, “<a href="https://ieeexplore.ieee.org/document/10662926">Modulation in Voltage Source Inverters: an Algebraic Approach</a>,” IEEE Access, vol. 12, pp. 122474-122484, 2024, Print ISSN: 2169-3536, Online ISSN: 2169-3536, DOI: 10.1109/ACCESS.2024.3452770; u skladu sa ovim će biti promenjena predavanja</b><br>
+</li>
+
+<li>
+<b>NOVO: Predrag Pejović, Takanobu Ohno, Uroš Borović, Spasoje Mirić, “<a href="https://www.nature.com/articles/s41598-025-92388-9">Pulse width modulation for current source inverters with arbitrary number of phases</a>,” Nature, Scientific Reports, vol. 15, 8744, 2025, Online ISSN: 2045-2322, DOI: 10.1038/s41598-025-92388-9; u skladu sa ovim će biti promenjena predavanja<br>
+Ili možda bolje: <a href="TPEL-Reg-2024-04-1030_Proof_hi.pdf">kako je rad trebalo da izgleda</a></b><br>
+</li>
+
+</ol>
+
+<li>
+<a href="inv-dopuna-12-06-2026.pdf"><b>Dopunske beleške za predavanja 12.06.2026. godine</b></a>
+</li>
+
+<li>
+<b>Pomoćni materijal:</b> <a href="https://zenodo.org/record/2604337/files/fazorska-transformacija-puna.pdf?download=1"><b>Fazorska transformacija</b></a> <a href="https://doi.org/10.5281/zenodo.2604337"><img src="https://zenodo.org/badge/DOI/
+</li>
+
+10.5281/zenodo.2604337.svg" alt="DOI" height="12"></a> ili <a href="https://zenodo.org/record/2604333/files/phasor-transform.pdf?download=1"><b>Phasor Transform</b></a> <a href="https://doi.org/10.5281/zenodo.2604333"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.2604333.svg" alt="DOI" height="12"></a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="bidirekcioni-ac-dc-konvertori.pdf">Bidirekcioni AC/DC konvertori</a>
+</li>
+
+<li>
+<a style="font-weight: bold;" href="ciklokonvertori.pdf">Ciklokonvertori</a>
+</li>
+
+</ol>
+
+<a style="font-weight: bold;" href="zahvalnica.html">zahvalnica</a><br>
+
+<hr style="width: 100%; height: 2px;">
+
+<h4>
+HANDOUTS
+</h4>
+
+<ol>
+
+<li>
+<a href="handout1.pdf">handout1.pdf</a>
+</li>
+
+<li>
+<a href="handout2.pdf">handout2.pdf</a>
+</li>
+
+<li>
+<a href="handout3.pdf">handout3.pdf</a>
+</li>
+
+<li>
+<a href="Space-Vector-Modulation.pdf">Space Vector Modulation.pdf</a>
+</li>
+
+</ol>
+
+<hr style="width: 100%; height: 2px;">
+  
+
+
+</body></html>
