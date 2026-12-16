@@ -4,3 +4,4 @@ oe3ee = Energetska elektronika
 oe2em = Električna merenja
 oe3ae = Analogna elektronika 2
 19e043dos = Digitalna obrada signala
+19e043vlsi = VLSI
