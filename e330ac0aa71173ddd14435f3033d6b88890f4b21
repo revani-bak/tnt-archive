@@ -1,0 +1,98 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Linkovi</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.linkovi{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Korisni linkovi</h2>
+			<br />
+			
+			<p> 
+				<ul>
+					<li> <a target="_blank" href="http://www.seas.upenn.edu/%7Eese171/vhdl/vhdl_primer.html#_Toc526061340">Tutorijal za VHDL - University of Pensylvania</a><br /> </li>
+					<li> <a target="_blank" href="http://www.electronicshub.org/vlsi-projects-for-engineering-students">Ideje za lepe projekte - Electronics Hub</a><br /> </li>
+					<li> <a target="_blank" href="http://www.bitweenie.com/listings/vhdl-type-conversion/">Konverzija tipova (std_logic_vector, integer, signed, unsigned) 
+					u VHDL-u</a><br /> </li>
+                    <!--
+                    <li> <a target="_blank" href="https://www.digikey.com/eewiki/pages/viewpage.action?pageId=15925278#VGAController(VHDL)-CodeDownloads">Opis jednog
+                    VGA kontrolera u VHDL-u</a><br /> </li>
+                    <li> <a target="_blank" href="https://www.ericeastwood.com/lab/vga-simulator/">VGA simulator</a><br /> </li>
+					-->
+                    <li> <a target="_blank" href="https://www.maximintegrated.com/en/design/technical-documents/app-notes/4/4400.html">Jednostavan generator pseudo slučajnih brojeva u hardveru</a><br /> </li>
+					<li> <a target="_blank" href="https://www.youtube.com/watch?v=eyNU6mn_-7g">Clock Domain Crossing video</a><br /> </li>
+                    
+				
+				
+				</ul>
+			</p>
+			
+			<p> 
+			</p>
+
+		</div>
+	</div>
+</div>
+
+</body></html>

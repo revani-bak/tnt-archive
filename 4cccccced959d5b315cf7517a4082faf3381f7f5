@@ -1,0 +1,314 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Početna</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.index{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+				
+			<p>
+				<b>Projektovanje VLSI sistema (19E043VLSI) </b>: obavezni predmet u 5. semestru na Odseku za elektroniku i digitalne sisteme (akreditacija 2019).
+				<br />
+				<br />
+                <b>Projektovanje VLSI sistema 2 (19E043VLSI) </b>: izborni predmet u 1. semestru master studija na Odseku za elektroniku i digitalne sisteme (akreditacija 2019).<br /> 
+                    Može se birati <b>samo</b> ako na osnovnim studijama <b>nije</b> biran predmet Uvod u projektovanje VLSI sistema (13E044UPV)
+				<br />
+				
+				<br />
+
+				<b>Program predmeta</b>:
+					<ul>
+						<li><b>Jezici za opis hardvera</b>: Dijagram toka HDL projektovanja. Uvod u Verilog HDL i VHDL. Osnovne konstrukcije HDL jezika. Nivoi projektovanja, opis interfejsa, opis ponašanja sistema, konkurentnost procesa, zadavanje vremenskih parametara. </li>
+						<li><b>Simulacija i verifikacija</b>: funkcionalna, RTL i simulacija na nivou logičkih kola. Vremenski parametri, kritične putanje signala. Verifikacija električne šeme, vremenska i formalna verifikacija.</li>
+						<li><b>Projektovanje VLSI sistema korišćenjem FPGA čipova</b>: aktuelne FPGA familije, alati za projektovanje, primena VHDL-a. Praktični aspekti projektovanja: funkcionalnost i fleksibilnost, ekonomičnost, brzina rada. FPGA kao prototip u projektovanju VLSI sistema.</li>
+					</ul>
+                    
+                
+				
+				Nabavku neophodne opreme za održavanje ovog kursa omogućili su:<br />
+				
+				<a href="https://www.elsys-eastern.com/"><img src="images/sponsors/elsys.png" width=190px></img></a>
+				
+                <a href="https://tannera.io"><img src="images/sponsors/tannera.png" width=190px></img></a> 
+				
+				<a href="https://mpn.gov.rs"><img src="images/sponsors/mpn.png" width=190px></img></a>
+				
+				<br />
+			</p>
+			
+			<br />
+			
+			<h3> Obaveštenja: </h3> 
+				
+			<p>	
+                <ul>
+					<li><b>15.12.2026.</b> <font color="#173800"> Objavljen je tekst projekta za školsku 2026/27. godinu. Sve informacije objavljene
+                        su na stranici Projekti. Konsultacije za projektni zadatak biće organizovane po potrebi.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>4.12.2026.</b> <font color="#173800"> Objavljeno je uputstvo za uvodni deo treće laboratorijske vežbe na stranici Laboratorija.  
+                        Raspored studenata po terminima studenti mogu očekivati sledeće sedmice, a vežba se održava u sedmici 25.12. i 29.12.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>3.12.2026.</b> <font color="#173800"> Termin vanrednih vežbi je promenjen na <b>petak, 4.12, od 8 do 11 č u sali 62</b>. 
+						Obavezno pratiti sajt i Teams grupu za eventualne izmene.<br />
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>2.12.2026.</b> <font color="#173800"> Vanredni termin vežbi će biti održan u petak, 4.12, od 18 do 22 č u sali 311. 
+						Obavezno pratiti sajt i Teams grupu za eventualne izmene.<br />
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>17.11.2026.</b> <font color="#173800"> Nastavak vanrednih vežbi biće održan u sredu, 18.11, od 8 do 10 časova u sali 55. 
+						Obavezno pratiti sajt i Teams grupu za eventualne izmene.<br /> <br/>
+                        
+                        Studenti mogu poneti svoje laptop računare ukoliko žele samostalno da rade primere u toku nastave.
+                        </font>
+                    </li>
+                    <br/>
+					
+					<li><b>13.11.2026.</b> <font color="#173800">Na stranici Laboratorija objavljen je raspored studenata po terminima u uputstvo
+						za drugu laboratorijsku vežbu.
+                        <b>Dozvoljeno je menjanje termina bez prethodnog obaveštavanja nastavnika.</b> 
+						<br />
+                    </li>
+                    <br />
+				
+					<li><b>9.11.2026.</b> <font color="#173800"> Vanredni termin vežbi će biti održan u petak, 13.11, od 8 do 12 časova u sali Lola 1. 
+						Obavezno pratiti sajt i Teams grupu za eventualne izmene.<br /> <br/>
+                        
+                        Studenti mogu poneti svoje laptop računare ukoliko žele samostalno da rade primere u toku nastave.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>1.11.2026.</b> <font color="#173800">Na stranici Laboratorija objavljen je raspored studenata po terminima za prvu laboratorijsku vežbu.
+                        <b>Dozvoljeno je menjanje termina bez prethodnog obaveštavanja nastavnika.</b> U slučaju grešaka u rasporedu studenata po grupama, iste 
+                        prijaviti <b>što pre.</b> Studentima koji su prošle godine radili laboratorijske vežbe mogu se priznati poeni. Studenti koji su to eksplicitno 
+						tražili zbog toga nisu u rasporedu.<br />
+                    </li>
+                    <br />
+				
+					<li><b>27.10.2026.</b> <font color="#173800"> Objavljeno je uputstvo za uvodni deo prve laboratorijske vežbe na stranici Laboratorija.  
+                        Raspored studenata po terminima studenti mogu očekivati do kraja nedelje. Laboratorijske vežbe počinju u prvoj sedmici novembra.
+                        </font>
+                    </li>
+                    <br/>
+					
+					<li><b>27.10.2026.</b> <font color="#173800">Ukoliko ima studenata koji žele da im se priznaju poeni sa laboratorijskih vežbi od prošle godine, potrebno
+						je da se jave mejlom nastavniku za vežbe najkasnije do nedelje, 1.11, ako već nisu poslali mejl na tu temu. Studenti biraju da 
+						li im se priznaju poeni od prošle godine za obe vežbe ili rade ponovo obe vežbe. To su jedine dve opcije i nije moguće parcijalno priznavanje poena. 
+						Ukoliko bude organizovana i treća laboratorijska vežba, nju će svakako raditi i studenti kojima su priznati poeni od prošle godine.
+						<br />
+                    </li>
+                    <br />
+				
+				
+					<li><b>20.10.2026.</b> <font color="#173800"> Vanredni termin vežbi će biti održan u utorak, 27.10, u 8 časova u sali 55. Očekivano
+						trajanje bloka vežbi je 4 sata, ali je sala rezervisana do 14 č. Obavezno pratiti sajt i Teams grupu za eventualne izmene.<br /> <br/>
+                        
+                        Studenti mogu poneti svoje laptop računare ukoliko žele samostalno da rade primere u toku nastave.
+                        Uputstvo za instalaciju softvera je dostupno na stranici Vežbe.
+                        </font>
+                    </li>
+                    <br/>
+					
+					<li><b>30.9.2026.</b> <font color="#173800"> 
+                        Dobrodošli na kurs Projektovanje VLSI sistema u školskoj 2026/27! 
+                        <br /> <br/> 
+                        Predavanja i vežbe će se održavati uživo prema rasporedu časova.
+                        <br /> <br/>
+                        Pratiti sajt za sva dodatna obaveštenja. Za potrebe obaveštavanja, koristiće se i MS Teams grupa dostupna na 
+						<a href="https://teams.microsoft.com/l/team/19%3AY1UCkgoFFLit3Q2LfX-IrnKKTiPIDKkokHfbiebWPew1%40thread.tacv2/conversations?groupId=01e3d0a7-04ab-433d-b980-f2a041e03aef&tenantId=1774ef2e-9c62-478a-8d3a-fd2a495547ba">linku</a>.
+						Eventualna hitna obaveštenja će biti objavljivana samo u Teams grupi. Obratiti pažnju da ni jedan kanal ne ostane "hidden". 
+						Molimo studente da ne šalju zahteve za učlanjenje u prošlogodišnju grupu.
+						</font> 
+                    </li>
+                    <br/>
+					
+					
+					<!--
+					<li><b>25.2.2026.</b> <font color="#173800"> Odbrana projekta će se održati prema sledećem  
+                        <a href="materijali/projekti/19e043vlsi_2025_odbrane_raspored.pdf">rasporedu</a>. Na odbranu obavezno poneti opremu. Poželjno 
+						je korišćenje ličnih računara. Studenti koji ne mogu doneti svoj računar bi trebalo da pokrenu projekat u verziji Vivada dostupnoj 
+						u laboratoriji. Poneti kod na nekoj prenosnoj memoriji, za slučaj tehničkih problema sa mejlom.
+                        <br /> <br />
+                        Na odbrani, studenti samostalno treba da demonstriraju svoj projekat i da poznaju svaki deo sistema do najsitnijih detalja.
+                        Studenti eventualno mogu očekivati zadatak poput male modifikacije kojom se dokazuje poznavanje koda. 
+						<br /> <br />
+						Dozvoljena je zamena termina između studenata bez prethodnog obaveštavanja nastavnika.
+						<br /> <br />
+						Ukoliko ima studenata koji su poslali projekat, a nisu u rasporedu, neophodno je da se jave na petrovicv@etf.rs što pre
+						i da ponovo pošalju projekat.
+                    </li>
+                    <br/>
+					
+					<li><b>31.01.2026.</b> <font color="#173800"> Ažuriran je tekst projekta, kao i prateći fajlovi, tako da sada sadrže informacije potrebne
+						za drugu fazu projekta za školsku 2025/26. godinu. Sve informacije uključujući i obaveštenje o preuzimanju opreme objavljene
+                        su na stranici Projekti. Konsultacije za projektni zadatak biće organizovane po potrebi.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>31.01.2026.</b> <font color="#173800"> Treća laboratorijska vežba neće biti održana. Umesto nje, pripremljena je demonstracija za 
+						korišćenje integrisanog logičkog analizatora. Dostupna je na linkovima: 
+						<a href="https://etfbgacrs.sharepoint.com/:v:/s/19E043VLSI202526/IQCFn8Qs4OTFQ4WArkAv90fXAQq-8tGJbRSI8V_0p3QK6Dw?e=RbYy9p">deo 1</a>,  
+                        <a href="https://etfbgacrs.sharepoint.com/:v:/s/19E043VLSI202526/IQAbRvrAeGHbTrxmCj1pTBzhATMQmpFjBlKveiX-Zpvosvc?e=y3ggL1">deo 2</a>. 
+						<br/>
+						Poeni namenjeni trećoj laboratorijskoj vežbi biće alocirani za praktični deo projekta.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>13.01.2026.</b> <font color="#173800"> Objavljen je tekst prve faze projekta za školsku 2025/26. godinu. Sve informacije objavljene
+                        su na stranici Projekti. Konsultacije za projektni zadatak biće organizovane po potrebi.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>9.12.2025.</b> <font color="#173800"> Objavljeno je uputstvo za uvodni deo druge laboratorijske vežbe kao i raspored studenata po terminima
+						na stranici Laboratorija.  
+                        </font>
+                    </li>
+                    <br/>
+					
+					<li><b>8.12.2025.</b> <font color="#173800"> Vanredni termini vežbi će biti održani u utorak, 9.12, u 8 časova u sali 57, i u sredu u 8 časova u sali 312.
+                        Obavezno pratiti sajt za eventualne izmene.
+						<br />						
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>28.11.2025.</b> <font color="#173800">Ukoliko ima studenata koji žele da im se priznaju poeni sa laboratorijskih vežbi od prošle godine, potrebno
+						je da se jave mejlom nastavniku za vežbe najkasnije do nedelje, 30.11, bez obzira na to da li su već poslali mejl na tu temu. Studenti biraju da 
+						li im se priznaju poeni od prošle godine za obe vežbe ili rade ponovo obe vežbe. To su jedine dve opcije i nije moguće parcijalno priznavanje poena. 
+						Ove školske godine se očekuje i treća laboratorijska vežba, pa će nju svakako raditi i studenti kojima su priznati poeni od prošle godine.
+						<br />
+                    </li>
+                    <br />
+				
+					<li><b>28.11.2025.</b> <font color="#173800">Na stranici Laboratorija objavljen je raspored studenata po terminima za prvu laboratorijsku vežbu.
+                        <b>Dozvoljeno je menjanje termina bez prethodnog obaveštavanja nastavnika.</b> U slučaju grešaka u rasporedu studenata po grupama, iste 
+                        prijaviti <b>što pre.</b><br />
+                    </li>
+                    <br />
+				
+					<li><b>26.11.2025.</b> <font color="#173800"> Objavljeno je uputstvo za uvodni deo prve laboratorijske vežbe na stranici Laboratorija.  
+                        Raspored studenata po terminima studenti mogu očekivati do nedelje. Laboratorijske vežbe počinju od ponedeljka 1.12.
+                        </font>
+                    </li>
+                    <br/>
+				
+					<li><b>13.11.2025.</b> <font color="#173800"> Vanredni termini vežbi će biti održani u utorak, 18.11, u 8 časova u sali 57, i u sredu u 8 časova u sali 312.
+                        Obavezno pratiti sajt za eventualne izmene.<br /> <br/>
+                        
+                        Studenti mogu poneti svoje laptop računare ukoliko žele samostalno da rade primere u toku nastave.
+                        Uputstvo za instalaciju softvera je dostupno na stranici Vežbe.
+                        </font>
+                    </li>
+                    <br/>
+				
+					
+					<li><b>3.11.2025.</b> <font color="#173800"> 
+                        Preporučujemo studentima da se priključe timu za predmet 19E043VLSI 2025/26. (Projektovanje VLSI sistema) na platformi Microsoft Teams. 
+                        Link za ovaj predmet je 
+                        <a href="https://teams.microsoft.com/l/team/19%3AgOGj8BYvKgCp6EzNCAwPrrB0VCj-CXGVAgC3dn8kQd81%40thread.tacv2/conversations?groupId=2cbb4c73-9f9d-415c-889c-65bf5a8863e7&tenantId=1774ef2e-9c62-478a-8d3a-fd2a495547ba">LINK</a>. 
+                        
+                        Grupa je napravljena radi bržeg obaveštavanja po potrebi i radi transparentnije kolaboracije na projektu.
+                        </font> 
+                    </li>
+                    <br/>
+					
+					<li><b>3.11.2025.</b> <font color="#173800"> 
+                        Dobrodošli na kurs Projektovanje VLSI sistema u školskoj 2025/26! 
+                        <br /> <br/> 
+                        Predavanja i vežbe će se održavati uživo prema rasporedu časova.
+                        <br /> <br/>
+                        Pratiti sajt za sva dodatna obaveštenja.
+                        <br /> <br/>
+                        Za potrebe obaveštavanja, koristiće se i nova MS Teams grupa koja će uskoro biti napravljena. Molimo studente da ne šalju zahteve za učlanjenje u prošlogodišnju MS Teams grupu.  
+						</font> 
+                    </li>
+                    <br/>
+					-->
+
+	  
+                    
+					
+					<br />
+				</ul>
+				<br />
+			</p>
+		</div>
+	</div>
+</div>
+
+</body></html>

@@ -1,0 +1,208 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Projekti</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.projekti{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Projekti</h2>
+			
+			<br/>
+                Tekst projekta <a target="_blank" href="materijali/projekti/projekat_26_27.zip"><img src="images/zip.png" width=24px height=24px></img></a>	
+                <br/>
+                <br/>
+                Kolega Nenad Tepavac je pripremio uputstvo za korišćenje logera iz Vivada koje može olakšati debagovanje. Ono je dostupno na 
+                <a target="_blank" href="materijali/projekti/vivado_loger.7z">linku</a>. <br/>
+                
+				<!--
+            
+                Osvojeni poeni na projektima na praktičnom delu 	<a target="_blank" href="rezultati/13e044upv_2021_projekti_poeni.pdf"><img src="images/pdf.png" width=24px height=24px></img></a>	
+                -->
+                <br/>
+                                 
+            <br/>
+		
+           
+            <p><b>Obaveštenje o projektu 2026/27.</b> <br />
+				Projekat se sastoji od dve faze. Rokovi za završetak odgovarajućih faza projekta su:
+                <br />
+                1. faza: 11.01.2027. u 23.59
+                <br />
+                2. faza: 10.02.2027. u 23.59
+                <br /> 
+                <br /> 
+                
+                Projekat se radi u parovima. Prepisivanje se sankcioniše oduzimanjem svih poena i disciplinskom prijavom. U januarskom 
+                ispitnom roku (nakon ispita) biće organizovana odbrana projekta gde će svaki student nezavisno braniti osvojene poene.
+                
+                <br /> 
+                <br /> 
+                
+				Ove školske godine je omogućeno da studenti pozajme hardverske platforme za rad od kuće. Hardverske platforme se mogu preuzeti
+                nakon što studenti završe i pošalju prvi deo projekta (moguće i pre praznika). 
+                
+				<br /> 
+                <br /> 
+                 
+                Rešenje projekta (vivado projekat upakovan u kompresovanu arhivu, sa svim fajlovima) poslati na mejl petrovicv@etf.rs.
+                Ime arhive treba da bude vlsi_faza1_GG.zip/.rar/.7z gde je GG redni broj grupe (npr. 09), ako se šalje prvi deo projekta,
+                odnosno vlsi_projekat_GG.zip/.rar/.7z ako se šalje finalna verzija projekta. 
+                Naslov mejla treba da bude <b>19E043VLSI - Projekat GG</b>. Vrlo je važno da mejl bude naslovljen kako je napisano, u 
+                suprotnom će biti isfiltriran. U tekstu mejla naglasiti koji deo projekta se šalje.
+                <br/><br />
+			</p>
+             
+			
+			<!--
+			<p><b>Specijalni projekti 2017/18.</b>
+				S obzirom na to da će uskoro biti podeljeni projekti, obaveštavamo studente o prijavi za izradu specijalnog projekta. 
+				Specijalni projekti treba da budu 2-3 puta (ili više :) ) ozbiljniji projekti od redovnih i namenjeni su studentima koji 
+				žele više da nauče. Ove školske godine biće realizovano 3 do 5 specijalnih projekata. Grupe koje rade ovakve projekte imaju 
+				više vremena za realizaciju (do 1. juna 2018.), dok redovni projekti moraju biti završeni do kraja decembra. 
+				Studenti zainteresovani za izradu specijalnog projekta treba da pošalju predlog projekta na 
+				<a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Prijava za specijalni projekat"><b>oe4upv@el.etf.rs</b></a><br />
+				najkasnije do <b>ponedeljka 13.11.2017</b>. <br />
+				
+				<br/>
+				
+				Kako bi zainteresovani studenti imali ideju o tome šta bi potencijalni projekti mogli da budu navodimo neke primere
+				specijalnih projekata iz ranijih godina:
+				
+				<ul>
+					<li><b>Implementacija bilateralnog filtra</b> - implementiran je hardver koji preko serijske veze (UART-a) šalje
+					<i>grayscale</i> sliku sa računara na FPGA, a na FPGA je, pored hardvera za serijsku vezu, implementiran bilateralni filtar za 
+					adaptivno potiskivanje šuma sa slike (<a href="https://en.wikipedia.org/wiki/Bilateral_filter">Wikipedia</a>). 
+					Slika se natrag na računar vraća takođe preko serijske veze.</li>
+					
+					<li><b>Implementacija diskterne vejvlet transformacije slike</b> - implementiran je hardver koji preko serijske veze
+					(UART-a) šalje <i>grayscale</i> sliku sa računara na FPGA, a na FPGA je, pored hardvera za serijsku vezu, implementiran
+					sistem koji izračnava diskretnu Harovu transformaciju slike 
+					(<a href="https://en.wikipedia.org/wiki/Haar_wavelet">Wikipedia</a>). Koeficijenti Harove transformacije se natrag na 
+					računar vraćaju takođe preko serijske veze. Osnovna ideja projekta je bila primena diskretne vejvlet transformacije u
+					kompresiji slike, ali to prevazilazi težinu samog projekta.</li>
+					
+					<li><b>Implementacija Radix-2 FFT algoritma</b> - implementiran je hardver koji preko serijske veze (UART-a) šalje
+					odbirke diskretnog signala sa računara na FPGA, a na FPGA je, pored hardvera za serijsku vezu, implementiran hardver koji
+					izračunava koeficijente diskretne Furijeove transformacije i natrag ih na šalje na računar takođe preko serijske veze. 
+					Omogućeno je da komponenta može lako da se podesi korišćenjem paketa konstanti da radi sa različitim dužinama signala.</li>
+					
+					<li><b>Implementacija digitalnog filtriranja signala</b> - implementiran je sistem koji komunicira sa A/D konvertorom
+					koji se nalazi na ploči DE1-SoC, kao i sa dodatnim D/A konvertorom. Između ta dva sistema implementiran je jedan 
+					FIR filtar korišćenjem direktne transponovane arhitekture.</li>
+					
+					<li><b>Pajplajn procesor</b> - implementiran je procesor koji ima mogućnost izvršavanja instrukcija u pajplajn modu 
+					(<a href="https://en.wikipedia.org/wiki/Instruction_pipelining">Wikipedia</a>). Omogućeno je nekoliko stepeni pajplajna
+					pri čemu su rešeni svi hazardi koji mogu nastati prilikom instrukcija skoka i sl.</li>
+					
+					<li><b>Prikaz slike u boji direktno sa interfejsa kamere</b> - Omogućen je prenos piksela slike sa kamerice 
+					u SDRAM memoriju i prikaz te slike na VGA displej. U projektu su rešeni različiti problemi sinhronizacije
+					sistema koji rade na različitim učestanostima signala takta, zatim problemi osvežavanja SDRAM memorije, kao
+					i rada u realnom vremenu.</li>
+					
+					<li><b>Sobelov detektor ivica</b> - Omogućen je prenos piksela <i>grayscale</i> slike sa kamerice i detekcija
+					ivica na slici korišćenjem Sobelovog operatora za detekciju ivica 
+					(<a href="https://en.wikipedia.org/wiki/Sobel_operator">Wikipedia</a>), kao i prikaz rezultata
+					detekcije ivica na VGA displeju. (<a href="https://www.youtube.com/watch?v=gvhYxoTtWOQ">YouTube</a>)</li>
+					
+					<br/>
+					Svi navedeni sistemi su testirani i verifikovani na DE1-SoC ili DE0-Nano platformama.
+				
+				</ul>
+				
+				<font color="#ff7400"><b>Dodatno, na stranici Korisni linkovi se nalazi link sa lepim idejama za projekte. Takođe u terminu predavanja
+				u sredu 8.11. studenti master studija koji su radili specijalne projekte će prezentovati svoje projekte. Prezentacije počinju od 10 č.
+				</b></font>
+				
+			</p>
+			-->
+			
+        <!--
+			<p><b>Korisni dokumenti, kodovi i linkovi</b> 
+				<ul>
+					<li> Uputstvo za korišćenje ploče DE1-SoC <a target="_blank" href="materijali/projekti/DE1-SoC_User_manual_reve.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Šema ploče DE1-SoC                   <a target="_blank" href="materijali/projekti/DE1-SoC-schematic.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Datasheet za AD konvertor            <a target="_blank" href="materijali/projekti/ADC_AD7928.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Datasheet za DA konvertor            <a target="_blank" href="materijali/projekti/DAC_LTC2607.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Datasheet pločice za DA konvertor    <a target="_blank" href="materijali/projekti/DAC_plocica_dc934af.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Uputstvo za miša                     <a target="_blank" href="materijali/projekti/mis1.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Kontroler PS2 tastature              <a target="_blank" href="https://www.digikey.com/eewiki/pages/viewpage.action?pageId=28278929"><img src="images/html.png" width=24px height=24px></img></a></li>
+                    <li> Wrapper za miša                      <a target="_blank" href="materijali/projekti/mis_wrapper.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					<li> Opis pločice 8x8 B click             <a target="_blank" href="http://www.mikroe.com/click/8x8-b"><img src="images/html.png" width=24px height=24px></img></a></li>
+					<li> Opis pločice Accel click             <a target="_blank" href="http://www.mikroe.com/click/accel"><img src="images/html.png" width=24px height=24px></img></a></li>
+					<li> Opis pločice Color click             <a target="_blank" href="http://www.mikroe.com/click/color"><img src="images/html.png" width=24px height=24px></img></a></li>
+					<li> Opis pločice 4x4 Keypad Board        <a target="_blank" href="https://www.mikroe.com/keypad-4x4-board"><img src="images/html.png" width=24px height=24px></img></a></li>
+					<li> Generička .tcl skripta za povezivanje FPGA pinova sa projektovanim dizajnom <a target="_blank" href="materijali/projekti/pin_assign_de1_soc.tcl"><img src="images/doc.png" width=24px height=24px></img></a></li>
+					<li> Test bench fajl koji upisuje signale VGA kontrolera u format za VGA simulator (za primer sa vežbi, prvi frejm se ne iscrtava zbog nedostatka hsync intervala na početku, ModelSim treba pokrenuti iz Quartus-a 
+                         kako bi se učitali fajlovi za PLL) <a target="_blank" href="materijali/projekti/moving_square.vht"><img src="images/doc.png" width=24px height=24px></img></a></li>
+                    <li> Ideja za konverziju broja iz binarnog u BCD format <a target="_blank" href="materijali/projekti/bin2bcd.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					
+				</ul>
+			</p>
+		-->
+			
+		</div>
+	</div>
+</div>
+
+</body></html>

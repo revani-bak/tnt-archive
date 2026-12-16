@@ -1,0 +1,116 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Vežbe</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.vezbe{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Vežbe</h2>
+			<br />
+			
+			<p> 
+				<ul>
+                
+                   
+					<li> <b>Uputstvo za instalaciju softvera</b> <a target="_blank" href="materijali/vezbe/uputstvo-instalacija.pdf"><img src="images/pdf.png" width=24px height=24px></img></a><br /> </li>
+					<br />
+					<!--
+					<li> <b>Uputstvo za korišćenje softvera</b> <a target="_blank" href="materijali/vezbe/uputstvo-koriscenje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a> <br /> </li>
+					<br />
+					-->
+					<li> <b>Blok 1</b> </li>
+					<ul>
+						<li> Prezentacija <a target="_blank" href="materijali/vezbe/casovi/prezentacija_v1_fsm.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+						<li> Opis konverzije iz binarnog u BCD kod <a target="_blank" href="materijali/vezbe/casovi/bin2bcd.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+						<li> Kodovi <a href="materijali/vezbe/casovi/cas1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+					</ul> <br />
+					
+					
+					<li> <b>Blok 2</b> </li>
+					<ul>
+						<li> Kodovi <a href="materijali/vezbe/casovi/cas2.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+						<li> Memorijski resursi u Xilinx FPGA serije 7: <a href="https://docs.xilinx.com/v/u/en-US/ug473_7Series_Memory_Resources"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                        <li> CLB u Xilinx FPGA serije 7: <a href="https://docs.xilinx.com/v/u/en-US/ug474_7Series_CLB"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					</ul> <br />
+					
+                    <li> <b>Blok 3</b> </li>
+					<ul>
+						<li> Materijali <a href="materijali/vezbe/casovi/cas3.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>
+                        <li> Vivado sinteza, detalji: <a href="https://docs.xilinx.com/v/u/2019.2-English/ug901-vivado-synthesis"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                        <li> Arhitektura DSP bloka: <a href="https://docs.xilinx.com/v/u/en-US/ug479_7Series_DSP48E1"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                        <li> Opis rada sintetizatora takta: <a href="https://www.electronics-notes.com/articles/radio/frequency-synthesizer/pll-indirect-digital-rf-synthesizer-basics.php"><img src="images/html.png" width=24px height=24px></img></a></li> 
+           <!--
+		   -->              
+                    </ul>
+				</ul>
+			</p>
+			
+			<p> 
+			</p>
+
+		</div>
+	</div>
+</div>
+
+</body></html>

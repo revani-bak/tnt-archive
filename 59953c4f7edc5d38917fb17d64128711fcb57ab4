@@ -1,0 +1,126 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Laboratorija</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.lab{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Laboratorija</h2>
+			<br />
+			
+			<p> 
+				Laboratorijske vežbe se održavaju u laboratorijama 18 i 19 u paviljonu Rašović. Rade se u grupama od dva studenta. </br>
+				</br>
+				
+                Pre dolaska u laboratoriju, studenti treba da urade uvodni deo vežbe kod kuće. Fajlove treba da ponesu u laboratoriju na USB fleš memoriji ili, eventualno, da sačuvaju na nekom drive-u ili e-mail-u. U laboratoriji 
+                rade drugi deo vežbe. Uputstvo za drugi deo vežbe dobijaju u laboratoriji u papirnoj formi.</br>
+                </br>
+                
+                <b>Napomena</b>: Na laboratorijskim vežbama moguće je koristiti literaturu isključivo u papirnoj formi.</br>
+				</br>
+				
+				Kašnjenje na laboratorijske vežbe se toleriše maksimalno <b>do 10 minuta</b>. Vežbe počinju u tačno vreme koje je napisano u rasporedu studenata po terminima. Zamena termina je dozvoljena bez prethodnog obaveštavanja nastavnika.</br>
+				
+			</p>
+			            
+			</br>
+            
+			<b>Raspored studenata po grupama</b> <a target="_blank" href="materijali/lab/19e043vlsi_2026_grupe.pdf"><img src="images/pdf.png" width=24px height=24px></img></a>
+			
+			<p> <h3>Prva laboratorijska vežba</h3>
+				<ul>
+					<li> Uputstvo za uvodni deo prve laboratorijske vežbe <a target="_blank" href="materijali/lab/lab1-uputstvo-deo1.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+                	<li> Raspored studenata po terminima <a target="_blank" href="materijali/lab/19e043vlsi_2026_lab1_raspored.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Poeni sa prve laboratorijske vežbe <a target="_blank" href="materijali/lab/19e043vlsi_2026_lab1_poeni.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+				</ul>
+			</p>
+			
+			<p> <h3>Druga laboratorijska vežba</h3>
+				<ul>
+					<li> Uputstvo za uvodni deo druge laboratorijske vežbe  <a target="_blank" href="materijali/lab/lab2-uputstvo-deo1.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Raspored studenata po terminima <a target="_blank" href="materijali/lab/19e043vlsi_2026_lab2_raspored.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+				    <!--
+					<li> Poeni nakon druge laboratorijske vežbe <a target="_blank" href="materijali/lab/19e043vlsi_2025_lab2_rezultati.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li> 
+					-->
+				</ul>
+			</p>
+            
+			
+            <p> <h3>Treća laboratorijska vežba</h3>
+				<ul>
+                    <li> Prvi deo uputstva za treću laboratorijsku vežbu <a target="_blank" href="materijali/lab/lab3-uputstvo-deo1.zip"><img src="images/zip.png" width=24px height=24px></img></a></li>                
+					<!--
+					<li> Raspored studenata po terminima <a target="_blank" href="materijali/lab/19e043vlsi_2025_lab3_raspored.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					
+					<li> Poeni sa svih laboratorijskih vežbi <a target="_blank" href="materijali/lab/19e043vlsi_2023_lab3_rezultati.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					-->
+			</ul>
+			</p>
+			
+			
+		</div>
+	</div>
+</div>
+
+</body></html>

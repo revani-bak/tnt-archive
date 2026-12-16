@@ -1,0 +1,132 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Strict//EN">
+
+<html>
+<head>
+		
+	<title>19E043VLSI Predavanja</title>
+	<link rel="stylesheet" href="style.css" type="text/css">
+	<style>
+		div#sidebar li.predavanja{ text-decoration:none; background-color:#cae496; padding:10px; border:0px solid #004AA8; list-style:none; }	</style>
+	<!--For versions below Internet Explorer 7-->
+    <!--[if lt IE 7]>
+    <link rel="stylesheet" href="ie_style.css" type="text/css">
+    <![endif]-->
+</head>
+<body>
+<div id="headerwrap">
+	<div id="header">
+		<script>/*<a href="index.php"><img src="images/banner.png" width=800px height=150px></img> </a>*/</script>
+		<img src="images/banner.png" width=800px height=150px></img>
+	</div>
+</div><div id="middlewrap">
+	<div id="middle">
+				<div id="sidebar">
+			<ul>
+				<a href=index.php><li class="index">Početna</li></a>
+				<a href=predavanja.php><li class="predavanja">Predavanja</li></a>
+				<a href=vezbe.php><li class="vezbe">Vežbe</li></a>
+				<a href=lab.php><li class="lab">Laboratorija</li></a>
+				<a href=projekti.php><li class="projekti">Projekti</li></a>
+				 <a href=linkovi.php><li class="linkovi">Korisni linkovi</li></a>
+			</ul>
+
+			<br />
+			
+			<div id="contacts">
+				<h4>Kontakti:</h4>
+				
+				<h5>
+					Doc. dr Jelena Popović-Božović<br />
+					Kabinet 103<br />
+					E-mail: <a href="mailto:jelena@el.etf.rs?subject=13E044UPV Pitanje">jelena@el.etf.rs</a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+				
+                <h5>
+					Vladimir Petrović<br />
+					Kabinet 20, paviljon Rašović<br />
+					E-mail: <a href="mailto:petrovicv@etf.rs?subject=13E044UPV Pitanje">petrovicv@etf.rs</a><br />
+                    Lična stranica: <a href="http://tnt.etf.bg.ac.rs/~petrovicv/"><u>LINK</u></a><br />
+					Konsultacije:        prema dogovoru
+				</h5>
+                			
+				<!--
+				<h5>
+					E-mail predmeta: <a href="mailto:oe4upv@el.etf.rs@etf.rs?subject=13E044UPV Pitanje"><b>oe4upv@el.etf.rs</b></a><br />
+				</h5>
+				-->
+                
+				<h5>
+					Univerzitet u Beogradu<br />
+					Elektrotehnički fakultet<br />
+					Bulevar kralja Aleksandra 73<br />
+					11120 Beograd<br />
+					Republika Srbija
+				</h5>
+			</div>
+		</div>
+		<div id="content">
+			<h2>Predavanja</h2>
+			
+			
+
+			<br />
+			<ul>
+
+	                               
+			
+<!--					Šifra za otvaranje materijala sa predavanja je 19E043VLSI.<br />
+-->
+				<br />
+
+
+					<li> Uvodno predavanje 2026/27. <a target="_blank" href="materijali/predavanja/0 Uvodno predavanje VLSI 2026.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 1. predavanje: Jezici za opis hardvera - uvod <a target="_blank" href="materijali/predavanja/1 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 2. predavanje: VHDL, prvi deo <a target="_blank" href="materijali/predavanja/2 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 3. predavanje: VHDL, drugi deo <a target="_blank" href="materijali/predavanja/3 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 4. predavanje: VHDL, treci deo <a target="_blank" href="materijali/predavanja/4 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 5. predavanje: VHDL i RTL sinteza, Simulacija i verifikacija <a target="_blank" href="materijali/predavanja/5 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 6.a predavanje: Projektovanje struktura za testiranje IK <a target="_blank" href="materijali/predavanja/6a VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 6.b predavanje: Generisanje reusable koda <a target="_blank" href="materijali/predavanja/6b VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 7. predavanje (dopunjeno): Programabilne komponente, uvod <a target="_blank" href="materijali/predavanja/7 VLSI predavanje dopunjeno.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 8. predavanje: Programabilne komponente, FPGA prvi deo <a target="_blank" href="materijali/predavanja/8 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 9. predavanje: Programabilne komponente, FPGA drugi deo <a target="_blank" href="materijali/predavanja/9 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 10. predavanje: Programabilne komponente, CPLD <a target="_blank" href="materijali/predavanja/10 VLSI predavanje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> Pisanje izveštaja/završnog rada <a target="_blank" href="materijali/predavanja/VLSI pisanje izvestaja.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+
+
+
+
+
+
+
+				</br>	  
+ <!--				
+					Šifra za otvaranje materijala sa predavanja je 19E043VLSI.<br />
+
+                                        <li> 2. predavanje: VHDL, prvi deo 2009/10. <a target="_blank" href="materijali/predavanja/2 VHDL 1.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 3. predavanje: VHDL, drugi deo 2011/12. <a target="_blank" href="materijali/predavanja/3 VHDL 2.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 4. predavanje: Mašine stanja - realizacija u VHDL-u 2009/10. <a target="_blank" href="materijali/predavanja/4 FSM u VHDL-u.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 5. predavanje - 1. deo: Projektovanje struktura za testiranje IK 2012/13.  <a target="_blank" href="materijali/predavanja/5a Testiranje IK.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 5. predavanje - 2. deo: Generisanje VHDL koda za ponovno korišćenje 2012/13.<a target="_blank" href="materijali/predavanja/5b Ponovno koriscenje.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 6. predavanje: Programabilne komponente 1 2015/16. <a target="_blank" href="materijali/predavanja/6 Programabilne komponente 1.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 7. predavanje: Programabilne komponente 2 2015/16. <a target="_blank" href="materijali/predavanja/7 Programabilne komponente 2.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 8. predavanje: Programabilne komponente 3 2015/16. <a target="_blank" href="materijali/predavanja/8 Programabilne komponente 3.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 9. predavanje: CPLD komponente 2017/18. <a target="_blank" href="materijali/predavanja/9 CPLD komponente.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 10. predavanje: Pisanje izveštaja 2021/22. <a target="_blank" href="materijali/predavanja/10 Pisanje izvestaja.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					<li> 11. predavanje: Kratak uvod u SystemC 2015/16. <a target="_blank" href="materijali/predavanja/11 Kratak uvod u SystemC.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li>
+					</br>
+					<li> Primer završnog testa iz 2006. <a target="_blank" href="materijali/predavanja/ispit_2006_jun.pdf"><img src="images/pdf.png" width=24px height=24px></img></a></li> - test će na ispitima biti obimniji, ali će pitanja biti istog tipa
+				</ul>
+			</br>
+            -->
+			</br>Dodatna literatura:
+				<ul>
+					<li> Douglas L. Perry, <i>VHDL: Programming by Example</i>, 4<sup>th</sup> ed. McGraw-Hill, 2002. </li>
+				</ul>
+			</p>
+		</div>
+	</div>
+</div>
+
+</body></html>
